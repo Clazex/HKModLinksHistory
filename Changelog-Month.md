@@ -186,10 +186,6 @@
 
 - Version: 1.0.3.0 -> 1.0.3.1
 
-### GhostPlando
-
-- Version: 1.0.0.0 -> 1.0.0.1
-
 ### GodhomeQoL
 
 - Version: 1.0.1.4 -> 2.1.0.0
@@ -222,7 +218,7 @@
 
 ### MoreStags
 
-- Version: 1.1.2.4 -> 1.1.2.8
+- Version: 1.1.2.4 -> 1.1.2.9
 
 ### Pale Court Charms
 

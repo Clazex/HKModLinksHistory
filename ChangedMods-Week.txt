@@ -1,5 +1,3 @@
-MoreStags
-core.GMIC
 Architect
 HKMP.MoreTeams
 HKMP.Rounds
@@ -8,3 +6,4 @@ Isma&#x27;s Embrace
 ParryMod
 UltimateChickenKnight
 Wrong Gravity
+MoreStags

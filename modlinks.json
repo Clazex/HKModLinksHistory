@@ -8088,11 +8088,11 @@
   },
   "MoreStags": {
     "description": "A Randomizer connection which adds new stag stations",
-    "version": "1.1.2.8",
+    "version": "1.1.2.9",
     "links": {
       "type": "universal",
-      "sha256": "CAF0BE52A21F315093E0F54721AF116095601A451BC197AEAC307041FB6C801B",
-      "url": "https://github.com/TheMathGeek314/MoreStags/releases/download/v1.1.2.8/MoreStags.zip"
+      "sha256": "8970D2E596A24A9E8B7E4B1673EA75DBA7CB1C4A64F1E9D4D94BA6FF1613D42A",
+      "url": "https://github.com/TheMathGeek314/MoreStags/releases/download/v1.1.2.9/MoreStags.zip"
     },
     "dependencies": [
       "AlreadyEnoughPlayMaker",
