@@ -56,22 +56,6 @@
 
 - Description: Native macOS controller rumble for Hollow Knight 1.5.78.11833. Works through Rosetta. Tested with 8BitDo Ultimate 2. Supports only macOS builds.
 
-### Isma&#x27;s Embrace
-
-- Description: A Randomizer connection for swimming beneath the surface
-- Dependencies
-  + HKTool
-  + ItemChanger
-  + MenuChanger
-  + Randomizer 4
-  + RandomizerCore
-  + RandomizerCore.Json
-- Integrations
-  + CondensedSpoilerLogger
-  + ConnectionSettingsRando
-  + FStats
-  + RandoSettingsManager
-
 ### ItemReveal
 
 - Description: A Hollow Knight mod that allows you to reveal the location of specific items on the map at the start of a randomizer 4 save.
@@ -212,6 +196,13 @@
 
 - Version: 1.1.0.0 -> 1.2.0.0
 
+### Isma&#x27;s Embrace
+
+- Version: 1.0.0.0 -> 1.0.2.0
+- Integrations
+  + Added
+    - FStats
+
 ### MapChanger
 
 - Version: 1.3.11.0 -> 1.3.12.0
@@ -246,7 +237,7 @@
 
 ### UltimateChickenKnight
 
-- Version: 4.0.12.0 -> 4.0.12.1
+- Version: 4.0.12.0 -> 2.0.1.0
 
 ### Wrong Gravity
 

@@ -44,7 +44,7 @@
 
 ### UltimateChickenKnight
 
-- Version: 4.0.12.0 -> 4.0.12.1
+- Version: 4.0.12.0 -> 2.0.1.0
 
 ### Wrong Gravity
 
