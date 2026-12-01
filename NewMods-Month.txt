@@ -1,4 +1,3 @@
-Champion&#x27;s Shell
 QoL.Lite
 GeoShare
 Gaslight

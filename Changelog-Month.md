@@ -10,15 +10,6 @@
   + Gameplay
   + LLM-Assisted
 
-### Champion&#x27;s Shell
-
-- Description: Adds Champion&#x27;s Shell, a 1-notch charm found in Dirtmouth that shows enemy health bars. Upgrade it at the Nailsmith with geo and relics to deal bonus nail damage to nearly dead enemies.
-- Dependencies
-  + SFCore
-- Tags
-  + Charm
-  + LLM-Assisted
-
 ### CreatureSpawner
 
 - Description: Spawn any creature or boss anywhere with a hotkey (Ctrl by default; changeable in Mods &gt; Creature Spawner).
@@ -198,7 +189,7 @@
 
 ### Isma&#x27;s Embrace
 
-- Version: 1.0.0.0 -> 1.0.2.0
+- Version: 1.0.1.0 -> 1.0.2.0
 - Integrations
   + Added
     - FStats
