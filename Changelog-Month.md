@@ -222,10 +222,6 @@
 
 - Version: 2.0.0.0 -> 2.0.0.2
 
-### TheRealTransitionRando
-
-- Version: 1.1.1.0 -> 1.1.2.0
-
 ### UltimateChickenKnight
 
 - Version: 4.0.12.0 -> 2.0.1.0
