@@ -1,4 +1,3 @@
-QoL.Lite
 GeoShare
 Gaslight
 HKMP.MoreTeams

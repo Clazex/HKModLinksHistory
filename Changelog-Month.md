@@ -107,14 +107,6 @@
   + Gameplay
   + LLM-Assisted
 
-### QoL.Lite
-
-- Description: A range of quality of life changes that are valid for Team Hitless no hit runs.
-- Dependencies
-  + Vasi
-- Tags
-  + Utility
-
 ### Stumble
 
 - Description: The Knight is a little clumsy: every so often while running, they trip, fall flat on their face, and have to pick themselves back up. With the Mantis Claw, they sometimes lose their grip on walls too.

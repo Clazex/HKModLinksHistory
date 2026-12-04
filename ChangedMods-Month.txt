@@ -1,4 +1,3 @@
-QoL.Lite
 Architect
 CustomizableAbilities
 GeoShare
