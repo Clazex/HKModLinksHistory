@@ -10,6 +10,15 @@
   + Gameplay
   + LLM-Assisted
 
+### Baseball Minigame
+
+- Description: Somebody left a baseball bat by the well in Dirtmouth, and Hornet has agreed to pitch. Hit home runs from Greenpath to the Path of Pain for relics (and Randomizer 4 checks).
+- Integrations
+  + Randomizer 4
+- Tags
+  + Gameplay
+  + LLM-Assisted
+
 ### CreatureSpawner
 
 - Description: Spawn any creature or boss anywhere with a hotkey (Ctrl by default; changeable in Mods &gt; Creature Spawner).
@@ -123,6 +132,17 @@
   + LLM-Assisted
   + Utility
 
+### Unsteady Body
+
+- Description: Steady Body has a second side. Turn it over at a bench and every nail strike sends the Knight flying: backwards, skywards, and into places they were never meant to reach.
+- Integrations
+  + Custom Knight
+  + ItemChanger
+- Tags
+  + Charm
+  + Gameplay
+  + LLM-Assisted
+
 ### core.GMIC
 
 - Description: a collection of HK-compatible shaders from G&#x27;MIC
@@ -145,9 +165,21 @@
 
 - Version: 3.39.5.0 -> 3.41.0.0
 
+### BugPrince
+
+- Version: 1.5.4.0 -> 1.5.5.0
+
+### Charm Rebalanced
+
+- Version: 3.0.7.0 -> 3.0.8.0
+
 ### CustomizableAbilities
 
 - Version: 1.5.0.0 -> 1.5.0.1
+
+### GodSeekerPlus
+
+- Version: 0.25.0.0 -> 0.26.0.0
 
 ### GodhomeQoL
 
@@ -166,7 +198,7 @@
 
 ### HKMP.Rounds
 
-- Version: 1.2.0.0 -> 2.0.0.0
+- Version: 1.2.0.0 -> 2.0.1.0
 - Dependencies
   + Added
     - Satchel
@@ -212,7 +244,7 @@
 
 ### UltimateChickenKnight
 
-- Version: 4.0.12.0 -> 2.0.1.0
+- Version: 4.0.12.0 -> 2.0.2.0
 
 ### Wrong Gravity
 

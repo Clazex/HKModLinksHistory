@@ -738,6 +738,28 @@
       "TheMathGeek_314"
     ]
   },
+  "Baseball Minigame": {
+    "description": "Somebody left a baseball bat by the well in Dirtmouth, and Hornet has agreed to pitch. Hit home runs from Greenpath to the Path of Pain for relics (and Randomizer 4 checks).",
+    "version": "0.1.0.0",
+    "links": {
+      "type": "universal",
+      "sha256": "133F0C53EC67C51CEEA72341D67811ED47AED61BB4732ED121284AD000D15DEF",
+      "url": "https://github.com/BShadid/HKFrontyardBaseball/releases/download/v0.1.0/FrontyardBaseball.zip"
+    },
+    "dependencies": [],
+    "repository": "https://github.com/BShadid/HKFrontyardBaseball",
+    "issues": "https://github.com/BShadid/HKFrontyardBaseball/issues",
+    "integrations": [
+      "Randomizer 4"
+    ],
+    "tags": [
+      "Gameplay",
+      "LLM-Assisted"
+    ],
+    "authors": [
+      "TCM"
+    ]
+  },
   "BenchDeploy": {
     "description": "Deploy Multi Bench use controller/keyboard. other player bench on itemsync MapSyncMod",
     "version": "1.4.4.0",
@@ -1355,11 +1377,11 @@
   },
   "BugPrince": {
     "description": "A Randomizer 4 connection which combines Blue Prince mechanics with Hollow Knight transition randomizer.",
-    "version": "1.5.4.0",
+    "version": "1.5.5.0",
     "links": {
       "type": "universal",
-      "sha256": "6DBCE68F1D5742AD5BB5356051104F94215167BA0BB5AD85B15C00DFDC598998",
-      "url": "https://github.com/dplochcoder/HollowKnight.BugPrince/releases/download/v1.5.4.0/BugPrince.zip"
+      "sha256": "92FBBF5ECA944FB78D00042834978A2AC42CF463F69CE039FF5119EC25C42C52",
+      "url": "https://github.com/dplochcoder/HollowKnight.BugPrince/releases/download/v1.5.5.0/BugPrince.zip"
     },
     "dependencies": [
       "Benchwarp",
@@ -1737,11 +1759,11 @@
   },
   "Charm Rebalanced": {
     "description": "Click [View Readme] to see all the changes. If you enjoy the mod, please consider giving the GitHub repository a star, this will help spread the mod to more people!",
-    "version": "3.0.7.0",
+    "version": "3.0.8.0",
     "links": {
       "type": "universal",
-      "sha256": "15C78ED5D2A4A49D2BADB58BE2D749FB2464CEBBE3EDAD04EC29F3C08DCFCCB0",
-      "url": "https://github.com/GyVn87/Charm-Rebalanced-Mod/releases/download/v3.0.7.0/CharmRebalanced.zip"
+      "sha256": "DAF4ECE32E429B89B37520AE7C49C3F782F12330911F4B7F8B6D3CB3D38FD2A8",
+      "url": "https://github.com/GyVn87/Charm-Rebalanced-Mod/releases/download/v3.0.8.0/CharmRebalanced.zip"
     },
     "dependencies": [
       "SFCore"
@@ -4875,17 +4897,18 @@
   },
   "GodSeekerPlus": {
     "description": "Various tweaks and utilities to enhance your Godhome experience",
-    "version": "0.25.0.0",
+    "version": "0.26.0.0",
     "links": {
       "type": "universal",
-      "sha256": "764DE0440103EC49F1F840DF144E678B79695F07B54D81BCCDC5F6B3E1753A52",
-      "url": "https://github.com/Clazex/HollowKnight.GodSeekerPlus/releases/download/v0.25.0/GodSeekerPlus.zip"
+      "sha256": "6DFEB2E7B98087F7692ABA4EEAC478E1307736E6B5F59E90716EBA63319075AD",
+      "url": "https://github.com/Clazex/HollowKnight.GodSeekerPlus/releases/download/v0.26.0/GodSeekerPlus.zip"
     },
     "dependencies": [
       "Osmi",
       "Satchel"
     ],
     "repository": "https://github.com/Clazex/HollowKnight.GodSeekerPlus/",
+    "issues": "https://github.com/Clazex/HollowKnight.GodSeekerPlus/issues/",
     "tags": [
       "Gameplay",
       "Utility"
@@ -4895,6 +4918,7 @@
       "HKLab",
       "Mulhima",
       "Roy",
+      "RunninglVlan",
       "nQvTgLrp"
     ]
   },
@@ -5506,11 +5530,11 @@
   },
   "HKMP.Rounds": {
     "description": "An HKMP addon that adds a round-based system, automatic round starts, and PvP win statistics.",
-    "version": "2.0.0.0",
+    "version": "2.0.1.0",
     "links": {
       "type": "universal",
-      "sha256": "07BDAACE477B9B14B19226D42DA0C6E4C00DA94512412BE11690EF2BCCD1D64F",
-      "url": "https://github.com/aristocrat27/HKMP.Rounds/releases/download/2.0.0.0/HKMP.Rounds.zip"
+      "sha256": "17C6C5955BEE146000ADCFC5CCCE4ACCEB091568DDDD1B88C2845D60BA27D78A",
+      "url": "https://github.com/aristocrat27/HKMP.Rounds/releases/download/2.0.1.0/HKMP.Rounds.zip"
     },
     "dependencies": [
       "HKMP",
@@ -9205,11 +9229,11 @@
   },
   "ParryMod": {
     "description": "Sekiro-inspired parry with hand-drawn animations, custom sounds and boss reactions. Adds Shinobi's Charm.",
-    "version": "1.0.1.0",
+    "version": "1.0.2.0",
     "links": {
       "type": "universal",
-      "sha256": "CFBA49177C0BA589F7A44B004517FB72A238B370EBD4B10D0FB8D415AA58D64A",
-      "url": "https://github.com/Lewixen/Parry-and-Back-Dash-Mods/releases/download/v1.0.1.0/ParryMod.zip"
+      "sha256": "305A48B1FAE3917EEC6FE5685233C25D665FDA75E81C7528748A1538DD1316B1",
+      "url": "https://github.com/Lewixen/Parry-and-Back-Dash-Mods/releases/download/1.0.2.0/ParryMod.zip"
     },
     "dependencies": [
       "SFCore"
@@ -12353,11 +12377,11 @@
   },
   "UltimateChickenKnight": {
     "description": "Ultimate Chicken Horse in Hollow Knight, using HKMP and the Architect mod.",
-    "version": "2.0.1.0",
+    "version": "2.0.2.0",
     "links": {
       "type": "universal",
-      "sha256": "2A6AEE33BD0E4BFB3ED99C90CC51B53EDC681D0594B99F3B83E4C5CF5FD8788B",
-      "url": "https://github.com/cometcake575/UltimateChickenKnight/releases/download/2.0.1.0/UltimateChickenKnight.zip"
+      "sha256": "0982485898911998708ED25E750437F1ABB687CE30C2BD5C07CCE57CC7B247DC",
+      "url": "https://github.com/cometcake575/UltimateChickenKnight/releases/download/2.0.2.0/UltimateChickenKnight.zip"
     },
     "dependencies": [
       "Architect",
@@ -12525,6 +12549,30 @@
     ],
     "authors": [
       "Briskless"
+    ]
+  },
+  "Unsteady Body": {
+    "description": "Steady Body has a second side. Turn it over at a bench and every nail strike sends the Knight flying: backwards, skywards, and into places they were never meant to reach.",
+    "version": "0.1.0.0",
+    "links": {
+      "type": "universal",
+      "sha256": "DF294087C02A5FD1F0FC09C94B99D72FFAF48C02A8FF380017220EC71CF38FD6",
+      "url": "https://github.com/BShadid/HKUnsteadyBodyMod/releases/download/v0.1/UnsteadyBody.zip"
+    },
+    "dependencies": [],
+    "repository": "https://github.com/BShadid/HKUnsteadyBodyMod",
+    "issues": "https://github.com/BShadid/HKUnsteadyBodyMod/issues",
+    "integrations": [
+      "Custom Knight",
+      "ItemChanger"
+    ],
+    "tags": [
+      "Charm",
+      "Gameplay",
+      "LLM-Assisted"
+    ],
+    "authors": [
+      "TCM"
     ]
   },
   "Upgraded DreamShield": {
