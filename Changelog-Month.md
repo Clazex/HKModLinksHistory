@@ -33,14 +33,6 @@
 - Tags
   + Utility
 
-### GeoShare
-
-- Description: Allows players to transfer Geo in HKMP lobbies using chat commands.
-- Dependencies
-  + HKMP
-- Tags
-  + Gameplay
-
 ### HKMP.MoreTeams
 
 - Description: An HKMP addon that adds 8 additional teams and the ability to create custom ones.
@@ -163,7 +155,7 @@
 
 ### Architect
 
-- Version: 3.39.5.0 -> 3.41.0.0
+- Version: 3.40.0.0 -> 3.41.0.0
 
 ### BugPrince
 
@@ -172,10 +164,6 @@
 ### Charm Rebalanced
 
 - Version: 3.0.7.0 -> 3.0.8.0
-
-### CustomizableAbilities
-
-- Version: 1.5.0.0 -> 1.5.0.1
 
 ### GodSeekerPlus
 
@@ -220,11 +208,7 @@
 
 ### MoreStags
 
-- Version: 1.1.2.4 -> 1.1.2.9
-
-### Pale Court Charms
-
-- Version: 1.4.0.0 -> 1.4.1.0
+- Version: 1.1.2.5 -> 1.1.2.9
 
 ### QoL
 

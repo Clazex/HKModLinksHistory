@@ -1,4 +1,3 @@
-UltimateChickenKnight
 Baseball Minigame
 BugPrince
 Charm Rebalanced

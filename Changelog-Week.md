@@ -48,5 +48,5 @@
 
 ### UltimateChickenKnight
 
-- Version: 4.0.12.1 -> 2.0.2.0
+- Version: 2.0.1.0 -> 2.0.2.0
 
