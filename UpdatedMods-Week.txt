@@ -4,3 +4,6 @@ GodSeekerPlus
 HKMP.Rounds
 ParryMod
 UltimateChickenKnight
+Architect
+HKMP.MoreTeams
+HKMP.Rounds

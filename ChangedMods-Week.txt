@@ -6,3 +6,9 @@ HKMP.Rounds
 ParryMod
 UltimateChickenKnight
 Unsteady Body
+Architect
+CosmicClone
+CustomMenuBackground
+HKMP.MoreTeams
+HKMP.Rounds
+HKMP.SharedGeo

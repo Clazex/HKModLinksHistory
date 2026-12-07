@@ -508,11 +508,11 @@
   },
   "Architect": {
     "description": "A Hollow Knight level editor mod, easily make and share custom levels with an in-game level editor and level sharer.",
-    "version": "3.41.0.0",
+    "version": "3.42.0.0",
     "links": {
       "type": "universal",
-      "sha256": "C948266DCD1621EE6AC01F14AC22F32ACF8E8F92C6744F232514AA111D316547",
-      "url": "https://github.com/cometcake575/Architect-HK/releases/download/3.41.0.0/Architect.zip"
+      "sha256": "EBCC591798D10F9A4DE941573B2CCD56D3E53A98ED4A023A2BC6D01C6B914CFD",
+      "url": "https://github.com/cometcake575/Architect-HK/releases/download/3.42.0.0/Architect.zip"
     },
     "dependencies": [
       "FsmMaster",
@@ -2211,6 +2211,24 @@
       "Nickc01"
     ]
   },
+  "CosmicClone": {
+    "description": "Spawns customizable shadow clones that mimic your movements, nail slashes, and spells to chase you.",
+    "version": "1.0.0.0",
+    "links": {
+      "type": "universal",
+      "sha256": "83B8F9AA5D243E17BD3102EF7CD10C173775CBA0FD5221055B1CF294C76832D0",
+      "url": "https://github.com/SleddedFrog/Hollow-Knight-CosmicClone/releases/download/Releases/CosmicClone-v1.0.0.zip"
+    },
+    "dependencies": [],
+    "repository": "https://github.com/SleddedFrog/Hollow-Knight-CosmicClone",
+    "tags": [
+      "Gameplay",
+      "LLM-Assisted"
+    ],
+    "authors": [
+      "SleddedFrog"
+    ]
+  },
   "CountDownForLife": {
     "description": "When CountDown went to zero,you will be punished",
     "version": "1.5.0.0",
@@ -2559,6 +2577,25 @@
       "Randomizer 4"
     ],
     "repository": "https://github.com/homothetyhk/CustomLogicInjector/"
+  },
+  "CustomMenuBackground": {
+    "description": "Replaces the main menu background with your own images. Put them in the mod's images folder and pick one (or random) in Options > Mods.",
+    "version": "0.2.0.0",
+    "links": {
+      "type": "universal",
+      "sha256": "E627AA277DAB0515A82280872716C65C92473026D2266846D45800BF3823C7EC",
+      "url": "https://github.com/sergiarjogo-prog/CustomMenuBackgroundImages/releases/download/v1.0.0/CustomMenuBackgroundImages.zip"
+    },
+    "dependencies": [],
+    "repository": "https://github.com/sergiarjogo-prog/CustomMenuBackgroundImages",
+    "issues": "https://github.com/sergiarjogo-prog/CustomMenuBackgroundImages/issues",
+    "tags": [
+      "Cosmetic",
+      "LLM-Assisted"
+    ],
+    "authors": [
+      "sergiarjogo-prog"
+    ]
   },
   "CustomPantheon": {
     "description": "A mod add an extra boss door in God Home,BossSequence decided by yourself .",
@@ -5507,11 +5544,11 @@
   },
   "HKMP.MoreTeams": {
     "description": "An HKMP addon that adds 8 additional teams and the ability to create custom ones.",
-    "version": "1.0.1.0",
+    "version": "1.0.1.1",
     "links": {
       "type": "universal",
-      "sha256": "EC824DB10B794B7CB5FDA06E6BC6E0697D666920D7D255B76C1A3E586F173AF4",
-      "url": "https://github.com/aristocrat27/HKMP.MoreTeams/releases/download/1.0.1.0/HKMP.MoreTeams.zip"
+      "sha256": "9637758EF2684204031C22593202A21C3B506C219D9899DF27F534C1D2811ACA",
+      "url": "https://github.com/aristocrat27/HKMP.MoreTeams/releases/download/1.0.1.1/HKMP.MoreTeams.zip"
     },
     "dependencies": [
       "HKMP"
@@ -5530,11 +5567,11 @@
   },
   "HKMP.Rounds": {
     "description": "An HKMP addon that adds a round-based system, automatic round starts, and PvP win statistics.",
-    "version": "2.0.1.0",
+    "version": "2.0.1.1",
     "links": {
       "type": "universal",
-      "sha256": "17C6C5955BEE146000ADCFC5CCCE4ACCEB091568DDDD1B88C2845D60BA27D78A",
-      "url": "https://github.com/aristocrat27/HKMP.Rounds/releases/download/2.0.1.0/HKMP.Rounds.zip"
+      "sha256": "0C762D92DAA92ED1582E53D50955ABBEA797790752104853FCF5B59A9CE4B563",
+      "url": "https://github.com/aristocrat27/HKMP.Rounds/releases/download/2.0.1.1/HKMP.Rounds.zip"
     },
     "dependencies": [
       "HKMP",
@@ -5543,6 +5580,31 @@
     "repository": "https://github.com/aristocrat27/HKMP.Rounds",
     "tags": [
       "Gameplay",
+      "Utility"
+    ],
+    "authors": [
+      "Aristocrat"
+    ]
+  },
+  "HKMP.SharedGeo": {
+    "description": "An HKMP addon that adds a shared team geo wallet with HKMP.MoreTeams support.",
+    "version": "1.0.0.0",
+    "links": {
+      "type": "universal",
+      "sha256": "0CEF6B09E07ED4E6F067ACC2238B29448BD9609398BD08A1A7CCD212859436F1",
+      "url": "https://github.com/aristocrat27/HKMP.SharedGeo/releases/download/1.0.0.0/HKMP.SharedGeo.zip"
+    },
+    "dependencies": [
+      "HKMP",
+      "ItemChanger",
+      "Satchel"
+    ],
+    "repository": "https://github.com/aristocrat27/HKMP.SharedGeo",
+    "integrations": [
+      "HKMP.MoreTeams"
+    ],
+    "tags": [
+      "Accessibility",
       "Utility"
     ],
     "authors": [

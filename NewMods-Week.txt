@@ -1,2 +1,5 @@
 Baseball Minigame
 Unsteady Body
+CosmicClone
+CustomMenuBackground
+HKMP.SharedGeo
