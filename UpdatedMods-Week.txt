@@ -7,3 +7,4 @@ UltimateChickenKnight
 Architect
 HKMP.MoreTeams
 HKMP.Rounds
+Charm Rebalanced

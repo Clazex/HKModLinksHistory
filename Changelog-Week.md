@@ -63,7 +63,7 @@
 
 ### Charm Rebalanced
 
-- Version: 3.0.7.0 -> 3.0.8.0
+- Version: 3.0.7.0 -> 3.0.9.0
 
 ### GodSeekerPlus
 

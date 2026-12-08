@@ -48,3 +48,4 @@ CustomMenuBackground
 HKMP.MoreTeams
 HKMP.Rounds
 HKMP.SharedGeo
+Charm Rebalanced

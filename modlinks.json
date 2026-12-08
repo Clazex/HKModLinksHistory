@@ -1759,11 +1759,11 @@
   },
   "Charm Rebalanced": {
     "description": "Click [View Readme] to see all the changes. If you enjoy the mod, please consider giving the GitHub repository a star, this will help spread the mod to more people!",
-    "version": "3.0.8.0",
+    "version": "3.0.9.0",
     "links": {
       "type": "universal",
-      "sha256": "DAF4ECE32E429B89B37520AE7C49C3F782F12330911F4B7F8B6D3CB3D38FD2A8",
-      "url": "https://github.com/GyVn87/Charm-Rebalanced-Mod/releases/download/v3.0.8.0/CharmRebalanced.zip"
+      "sha256": "685BD8B6551A3D285EDD49107FA611551D518F422A0B5CC326184C358DB47A62",
+      "url": "https://github.com/GyVn87/Charm-Rebalanced-Mod/releases/download/v3.0.9.0/CharmRebalanced.zip"
     },
     "dependencies": [
       "SFCore"
