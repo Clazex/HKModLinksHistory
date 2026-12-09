@@ -33,3 +33,6 @@ Architect
 HKMP.MoreTeams
 HKMP.Rounds
 Charm Rebalanced
+Architect
+HKMP.Timer
+HollowKnightTAS

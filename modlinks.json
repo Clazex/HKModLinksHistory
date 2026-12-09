@@ -508,11 +508,11 @@
   },
   "Architect": {
     "description": "A Hollow Knight level editor mod, easily make and share custom levels with an in-game level editor and level sharer.",
-    "version": "3.42.0.0",
+    "version": "3.42.0.1",
     "links": {
       "type": "universal",
-      "sha256": "EBCC591798D10F9A4DE941573B2CCD56D3E53A98ED4A023A2BC6D01C6B914CFD",
-      "url": "https://github.com/cometcake575/Architect-HK/releases/download/3.42.0.0/Architect.zip"
+      "sha256": "26575F01D9BF3712EEEC2A2814B116FEE108EFCE48D5E4BB3AD0557F6F340ED9",
+      "url": "https://github.com/cometcake575/Architect-HK/releases/download/3.42.0.1/Architect.zip"
     },
     "dependencies": [
       "FsmMaster",
@@ -1894,6 +1894,27 @@
     ],
     "authors": [
       "Stratos"
+    ]
+  },
+  "CinematicAspect": {
+    "description": "Fixes squashed video cinematics (intro, endings...) on non-16:9 screens. Made for ultrawide with WideCamera: cutscenes keep their 16:9 ratio with black bars on the sides.",
+    "version": "1.0.0.0",
+    "links": {
+      "type": "universal",
+      "sha256": "B71CE53408F5EA7F404BC0EC31F700A55FA0569065F1BD1E804E16E8E29FA009",
+      "url": "https://github.com/yanouzz/CinematicAspect/releases/download/v1.0.0.0/CinematicAspect.zip"
+    },
+    "dependencies": [
+      "WideCamera"
+    ],
+    "repository": "https://github.com/yanouzz/CinematicAspect/",
+    "issues": "https://github.com/yanouzz/CinematicAspect/issues",
+    "tags": [
+      "LLM-Assisted",
+      "Utility"
+    ],
+    "authors": [
+      "yanouzz"
     ]
   },
   "CollectorGlitchRemover": {
@@ -5636,11 +5657,11 @@
   },
   "HKMP.Timer": {
     "description": "Synchronized timer/stopwatch for Hollow Knight multiplayer through HKMP.",
-    "version": "1.2.0.0",
+    "version": "1.2.0.1",
     "links": {
       "type": "universal",
-      "sha256": "D3E513699B0208975CCD077A574726FC035DD6EE806F2CDD6FD4DB787772841C",
-      "url": "https://github.com/aristocrat27/HKMP.Timer/releases/download/1.2.0.0/HKMP.Timer.zip"
+      "sha256": "A17522BC3EF132405EDD4A7351F4B00917E1840C78F1F1C9F2AFA692DBC3AE52",
+      "url": "https://github.com/aristocrat27/HKMP.Timer/releases/download/1.2.0.1/HKMP.Timer.zip"
     },
     "dependencies": [
       "HKMP",
@@ -6215,11 +6236,11 @@
   },
   "HollowKnightTAS": {
     "description": "A TAS toolkit for Hollow Knight with a visual Studio editor, frame-by-frame input editing, recording and replay, timeline branching, MP4 export, and local control for AI agents and scripts. Windows only.",
-    "version": "0.1.7.0",
+    "version": "1.2.5.0",
     "links": {
       "type": "universal",
-      "sha256": "AF993061AF51EF7ED12804704DEC0FBF250F06E8A519E395D2DC1A3F243CE58F",
-      "url": "https://github.com/windplusflower/HollowKnightTASMod/releases/download/v0.1.7/HollowKnightTAS.zip"
+      "sha256": "03D10C8CFA933E4118B25FB1123BBF5BC5F9CBD56ADD6FD7185FAFC98916A9E9",
+      "url": "https://github.com/windplusflower/HollowKnightTASMod/releases/download/v1.2.5/HollowKnightTAS.zip"
     },
     "dependencies": [],
     "repository": "https://github.com/windplusflower/HollowKnightTASMod",

@@ -49,3 +49,7 @@ HKMP.MoreTeams
 HKMP.Rounds
 HKMP.SharedGeo
 Charm Rebalanced
+Architect
+CinematicAspect
+HKMP.Timer
+HollowKnightTAS

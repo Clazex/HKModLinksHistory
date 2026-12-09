@@ -19,6 +19,15 @@
   + Gameplay
   + LLM-Assisted
 
+### CinematicAspect
+
+- Description: Fixes squashed video cinematics (intro, endings...) on non-16:9 screens. Made for ultrawide with WideCamera: cutscenes keep their 16:9 ratio with black bars on the sides.
+- Dependencies
+  + WideCamera
+- Tags
+  + LLM-Assisted
+  + Utility
+
 ### CosmicClone
 
 - Description: Spawns customizable shadow clones that mimic your movements, nail slashes, and spells to chase you.
@@ -182,7 +191,7 @@
 
 ### Architect
 
-- Version: 3.40.0.0 -> 3.42.0.0
+- Version: 3.40.0.0 -> 3.42.0.1
 
 ### BugPrince
 
@@ -220,7 +229,11 @@
 
 ### HKMP.Timer
 
-- Version: 1.1.0.0 -> 1.2.0.0
+- Version: 1.1.0.0 -> 1.2.0.1
+
+### HollowKnightTAS
+
+- Version: 0.1.7.0 -> 1.2.5.0
 
 ### Isma&#x27;s Embrace
 
