@@ -3,18 +3,9 @@
 
 ## New mods
 
-### Baseball Minigame
+### AspectRatioFixes
 
-- Description: Somebody left a baseball bat by the well in Dirtmouth, and Hornet has agreed to pitch. Hit home runs from Greenpath to the Path of Pain for relics (and Randomizer 4 checks).
-- Integrations
-  + Randomizer 4
-- Tags
-  + Gameplay
-  + LLM-Assisted
-
-### CinematicAspect
-
-- Description: Fixes squashed video cinematics (intro, endings...) on non-16:9 screens. Made for ultrawide with WideCamera: cutscenes keep their 16:9 ratio with black bars on the sides.
+- Description: Aspect ratio fixes for ultrawide screens and display switching (formerly Cinematic Aspect). Video cinematics shown in 16:9 without distortion on non-16:9 screens, and native resolution at startup when the saved one doesn&#x27;t match the monitor (e.g. 32:9 monitor to 4K TV). Made to go with WideCamera.
 - Dependencies
   + WideCamera
 - Tags
@@ -48,17 +39,6 @@
   + Accessibility
   + Utility
 
-### Unsteady Body
-
-- Description: Steady Body has a second side. Turn it over at a bench and every nail strike sends the Knight flying: backwards, skywards, and into places they were never meant to reach.
-- Integrations
-  + Custom Knight
-  + ItemChanger
-- Tags
-  + Charm
-  + Gameplay
-  + LLM-Assisted
-
 
 ## Updated mods
 
@@ -66,17 +46,9 @@
 
 - Version: 3.41.0.0 -> 3.42.0.1
 
-### BugPrince
-
-- Version: 1.5.4.0 -> 1.5.5.0
-
 ### Charm Rebalanced
 
-- Version: 3.0.7.0 -> 3.0.9.0
-
-### GodSeekerPlus
-
-- Version: 0.25.0.0 -> 0.26.0.0
+- Version: 3.0.8.0 -> 3.0.9.0
 
 ### HKMP.MoreTeams
 
@@ -84,7 +56,7 @@
 
 ### HKMP.Rounds
 
-- Version: 2.0.0.0 -> 2.0.1.1
+- Version: 2.0.1.0 -> 2.0.1.1
 
 ### HKMP.Timer
 
@@ -93,12 +65,4 @@
 ### HollowKnightTAS
 
 - Version: 0.1.7.0 -> 1.2.5.0
-
-### ParryMod
-
-- Version: 1.0.1.0 -> 1.0.2.0
-
-### UltimateChickenKnight
-
-- Version: 2.0.1.0 -> 2.0.2.0
 

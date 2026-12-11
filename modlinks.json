@@ -586,6 +586,27 @@
     ],
     "repository": "https://github.com/fifty-six/HollowKnight.AsciiCamera/"
   },
+  "AspectRatioFixes": {
+    "description": "Aspect ratio fixes for ultrawide screens and display switching (formerly Cinematic Aspect). Video cinematics shown in 16:9 without distortion on non-16:9 screens, and native resolution at startup when the saved one doesn't match the monitor (e.g. 32:9 monitor to 4K TV). Made to go with WideCamera.",
+    "version": "1.1.0.0",
+    "links": {
+      "type": "universal",
+      "sha256": "0400D7335CEE7FE70D5EE383C9AAF5BB7E79DED3C921EA48011EAE09E172BC79",
+      "url": "https://github.com/yanouzz/AspectRatioFixes/releases/download/v1.1.0.0/AspectRatioFixes.zip"
+    },
+    "dependencies": [
+      "WideCamera"
+    ],
+    "repository": "https://github.com/yanouzz/AspectRatioFixes/",
+    "issues": "https://github.com/yanouzz/AspectRatioFixes/issues",
+    "tags": [
+      "LLM-Assisted",
+      "Utility"
+    ],
+    "authors": [
+      "yanouzz"
+    ]
+  },
   "Aspid Queen": {
     "description": "Adds a primal aspid boss fight to the Hall of Gods.",
     "version": "1.0.0.0",
@@ -1894,27 +1915,6 @@
     ],
     "authors": [
       "Stratos"
-    ]
-  },
-  "CinematicAspect": {
-    "description": "Fixes squashed video cinematics (intro, endings...) on non-16:9 screens. Made for ultrawide with WideCamera: cutscenes keep their 16:9 ratio with black bars on the sides.",
-    "version": "1.0.0.0",
-    "links": {
-      "type": "universal",
-      "sha256": "B71CE53408F5EA7F404BC0EC31F700A55FA0569065F1BD1E804E16E8E29FA009",
-      "url": "https://github.com/yanouzz/CinematicAspect/releases/download/v1.0.0.0/CinematicAspect.zip"
-    },
-    "dependencies": [
-      "WideCamera"
-    ],
-    "repository": "https://github.com/yanouzz/CinematicAspect/",
-    "issues": "https://github.com/yanouzz/CinematicAspect/issues",
-    "tags": [
-      "LLM-Assisted",
-      "Utility"
-    ],
-    "authors": [
-      "yanouzz"
     ]
   },
   "CollectorGlitchRemover": {

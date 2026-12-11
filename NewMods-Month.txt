@@ -11,3 +11,4 @@ CosmicClone
 CustomMenuBackground
 HKMP.SharedGeo
 CinematicAspect
+AspectRatioFixes
