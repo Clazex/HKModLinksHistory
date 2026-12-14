@@ -1,4 +1,3 @@
-Charm Rebalanced
 Architect
 CinematicAspect
 HKMP.Timer

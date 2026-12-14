@@ -19,10 +19,6 @@
 
 - Version: 3.42.0.0 -> 3.42.0.1
 
-### Charm Rebalanced
-
-- Version: 3.0.8.0 -> 3.0.9.0
-
 ### HKMP.Timer
 
 - Version: 1.2.0.0 -> 1.2.0.1
