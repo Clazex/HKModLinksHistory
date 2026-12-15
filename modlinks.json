@@ -694,11 +694,11 @@
   },
   "Back Dash": {
     "description": "Brings back the cut beta back dash: dash backwards without turning around, also as a shadow dash.",
-    "version": "1.0.0.0",
+    "version": "1.0.1.0",
     "links": {
       "type": "universal",
-      "sha256": "D8A7F66F3FABD9F151F70A76A09466BFDFE5E90BBEC54D3091F40BC2CBE0E0C5",
-      "url": "https://github.com/Lewixen/Parry-and-Back-Dash-Mods/releases/download/v1.0.0.0/BackDash.zip"
+      "sha256": "159E374D4BD7AE62B74BE684EC416B71AE17144230A0C51DDF9485288E53C375",
+      "url": "https://github.com/Lewixen/Parry-and-Back-Dash-Mods/releases/download/1.0.1.0/BackDash.zip"
     },
     "dependencies": [],
     "repository": "https://github.com/Lewixen/Parry-and-Back-Dash-Mods/blob/main/BACKDASH.md",
@@ -2012,6 +2012,28 @@
     ],
     "authors": [
       "Clazex"
+    ]
+  },
+  "CompanionMod": {
+    "description": "A party of up to four companions that follow you and fight in Hollow Knight: Knight clones with your abilities, or Hornet.",
+    "version": "1.3.0.0",
+    "links": {
+      "type": "universal",
+      "sha256": "3BE3C8DC10F1D28C6323EC10634DB27224436583F9E1FB1C40CA3B6D02B97A02",
+      "url": "https://github.com/Codingdell/HollowKnight.CompanionMod/releases/download/v1.3.0/CompanionMod.zip"
+    },
+    "dependencies": [],
+    "repository": "https://github.com/Codingdell/HollowKnight.CompanionMod",
+    "issues": "https://github.com/Codingdell/HollowKnight.CompanionMod/issues",
+    "integrations": [
+      "Custom Knight"
+    ],
+    "tags": [
+      "Gameplay",
+      "LLM-Assisted"
+    ],
+    "authors": [
+      "JamesStar"
     ]
   },
   "CompassAlwaysOn": {
@@ -6157,11 +6179,11 @@
   },
   "Hollow Knight 8-Player Co-op": {
     "description": "Local co-op for up to 8 players, with independent controls, charms and roles, shared progression, and configurable PvP arenas.",
-    "version": "0.11.2.0",
+    "version": "0.11.3.0",
     "links": {
       "type": "universal",
-      "sha256": "62FB936525F5A6A704A3C6854CBFC289C258F3DFD84A0148DEE4732BA9EDCB8A",
-      "url": "https://github.com/RaulSB-code/HollowKnight-Local8/releases/download/v0.11.2/HollowKnightLocal8-v0.11.2.zip"
+      "sha256": "1E3E3094B2CA4DDD81F80BB6D423E3E338792BC8D72E4570D1DF37B598823EAE",
+      "url": "https://github.com/RaulSB-code/HollowKnight-Local8/releases/download/v0.11.3/HollowKnightLocal8-v0.11.3.zip"
     },
     "dependencies": [],
     "repository": "https://github.com/RaulSB-code/HollowKnight-Local8",
@@ -6251,6 +6273,25 @@
     ],
     "authors": [
       "Windflower"
+    ]
+  },
+  "HollowPixelizer": {
+    "description": "Turns the whole game into pixel art, live: pixel size x2-x12, grid-snapped camera, redrawn characters, particles and glows, light steps, per-room colour palettes, CRT, and pixel menus and fonts. Makes everything from your own copy of the game.",
+    "version": "0.2.0.0",
+    "links": {
+      "type": "universal",
+      "sha256": "C5FC31860B7A58260F52FE696B3320CD0067588018178D8BE7493C38DA39E470",
+      "url": "https://github.com/QuestionMark00/HollowPixelizer/releases/download/v0.2.0/HollowPixelizer-0.2.0.zip"
+    },
+    "dependencies": [],
+    "repository": "https://github.com/QuestionMark00/HollowPixelizer/",
+    "issues": "https://github.com/QuestionMark00/HollowPixelizer/issues",
+    "tags": [
+      "Cosmetic",
+      "LLM-Assisted"
+    ],
+    "authors": [
+      "QuestionMark00"
     ]
   },
   "HollowPoint": {
@@ -8195,11 +8236,11 @@
   },
   "MoreStags": {
     "description": "A Randomizer connection which adds new stag stations",
-    "version": "1.1.2.9",
+    "version": "1.1.2.10",
     "links": {
       "type": "universal",
-      "sha256": "8970D2E596A24A9E8B7E4B1673EA75DBA7CB1C4A64F1E9D4D94BA6FF1613D42A",
-      "url": "https://github.com/TheMathGeek314/MoreStags/releases/download/v1.1.2.9/MoreStags.zip"
+      "sha256": "A64704EB6966E4AFBB348B56D26C9F8AE150D6AB2C0058BCEAD8032CFFEDE779",
+      "url": "https://github.com/TheMathGeek314/MoreStags/releases/download/v1.1.2.10/MoreStags.zip"
     },
     "dependencies": [
       "AlreadyEnoughPlayMaker",
@@ -8942,6 +8983,24 @@
       "Vitaxses"
     ]
   },
+  "OpenCrossroads": {
+    "description": "Removes the four blockades in the Infected Crossroads.",
+    "version": "1.0.0.0",
+    "links": {
+      "type": "universal",
+      "sha256": "399719BE80D3AFFB6BAB6DAD75B84B1A527FD857E0E22C670D692673837EF109",
+      "url": "https://github.com/FiNu235/OpenCrossroads/releases/download/1.0.0.0/OpenCrossroads.zip"
+    },
+    "dependencies": [],
+    "repository": "https://github.com/FiNu235/OpenCrossroads",
+    "tags": [
+      "Gameplay",
+      "LLM-Assisted"
+    ],
+    "authors": [
+      "FiNu_235"
+    ]
+  },
   "OrbTracker": {
     "description": "Points an arrow to the closest Whispering Root orb, and counts how many you have gotten.",
     "version": "1.1.4.0",
@@ -9312,11 +9371,11 @@
   },
   "ParryMod": {
     "description": "Sekiro-inspired parry with hand-drawn animations, custom sounds and boss reactions. Adds Shinobi's Charm.",
-    "version": "1.0.2.0",
+    "version": "1.0.3.0",
     "links": {
       "type": "universal",
-      "sha256": "305A48B1FAE3917EEC6FE5685233C25D665FDA75E81C7528748A1538DD1316B1",
-      "url": "https://github.com/Lewixen/Parry-and-Back-Dash-Mods/releases/download/1.0.2.0/ParryMod.zip"
+      "sha256": "30FB7060F2F8D474F15366E21326731878954A77E1B4F5D8F9B261FB2940A2A0",
+      "url": "https://github.com/Lewixen/Parry-and-Back-Dash-Mods/releases/download/1.0.3.0/ParryMod.zip"
     },
     "dependencies": [
       "SFCore"
@@ -11868,15 +11927,18 @@
     ]
   },
   "Stumble": {
-    "description": "The Knight is a little clumsy: every so often while running, they trip, fall flat on their face, and have to pick themselves back up. With the Mantis Claw, they sometimes lose their grip on walls too.",
-    "version": "0.2.0.0",
+    "description": "The Knight is a little clumsy: they trip while running, slip off walls, and have to pick themselves back up. With HKMP, friends can help.",
+    "version": "0.4.0.0",
     "links": {
       "type": "universal",
-      "sha256": "0D0B8B4523FDD4353BFD449A125775BD843222B3EA08EB422A7945B1DC058B22",
-      "url": "https://github.com/BShadid/HKStumbleMod/releases/download/v0.2/Stumble.zip"
+      "sha256": "56AC699BDC9293B4090B209282410B059453F0CFED8B163A143B46335AC348A2",
+      "url": "https://github.com/BShadid/HKStumbleMod/releases/download/v0.4/Stumble.zip"
     },
     "dependencies": [],
     "repository": "https://github.com/BShadid/HKStumbleMod",
+    "integrations": [
+      "HKMP"
+    ],
     "tags": [
       "Gameplay",
       "LLM-Assisted"
@@ -12636,11 +12698,11 @@
   },
   "Unsteady Body": {
     "description": "Steady Body has a second side. Turn it over at a bench and every nail strike sends the Knight flying: backwards, skywards, and into places they were never meant to reach.",
-    "version": "0.1.0.0",
+    "version": "0.1.1.0",
     "links": {
       "type": "universal",
-      "sha256": "DF294087C02A5FD1F0FC09C94B99D72FFAF48C02A8FF380017220EC71CF38FD6",
-      "url": "https://github.com/BShadid/HKUnsteadyBodyMod/releases/download/v0.1/UnsteadyBody.zip"
+      "sha256": "B2A7F91594178E7EDA550B6E6E1717D317482D973E53B70FF08C8AA111414F8E",
+      "url": "https://github.com/BShadid/HKUnsteadyBodyMod/releases/download/v0.1.1/UnsteadyBody.zip"
     },
     "dependencies": [],
     "repository": "https://github.com/BShadid/HKUnsteadyBodyMod",

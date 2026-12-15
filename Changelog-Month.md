@@ -28,6 +28,15 @@
   + Gameplay
   + LLM-Assisted
 
+### CompanionMod
+
+- Description: A party of up to four companions that follow you and fight in Hollow Knight: Knight clones with your abilities, or Hornet.
+- Integrations
+  + Custom Knight
+- Tags
+  + Gameplay
+  + LLM-Assisted
+
 ### CosmicClone
 
 - Description: Spawns customizable shadow clones that mimic your movements, nail slashes, and spells to chase you.
@@ -63,53 +72,16 @@
   + Accessibility
   + Utility
 
-### ItemReveal
+### HollowPixelizer
 
-- Description: A Hollow Knight mod that allows you to reveal the location of specific items on the map at the start of a randomizer 4 save.
-- Dependencies
-  + ItemChanger
-  + MapChanger
-  + MenuChanger
-  + RandoMapCore
-  + RandoMapMod
-  + RandoSettingsManager
-  + Randomizer 4
-  + RandomizerCore
+- Description: Turns the whole game into pixel art, live: pixel size x2-x12, grid-snapped camera, redrawn characters, particles and glows, light steps, per-room colour palettes, CRT, and pixel menus and fonts. Makes everything from your own copy of the game.
 - Tags
-  + Gameplay
+  + Cosmetic
   + LLM-Assisted
-  + Utility
 
-### NightmareAccess
+### OpenCrossroads
 
-- Description: Adds randomized non-consumable access requirements (Geo, Eggs, Essence, abilities, collectibles, etc.) to Randomizer 4 items and locations.
-- Dependencies
-  + ItemChanger
-  + MenuChanger
-  + Randomizer 4
-  + Satchel
-- Integrations
-  + AccessRandomizer
-  + AlphabetRando
-  + BenchRando
-  + Breakable Wall Randomizer
-  + CombatRandomizer
-  + CorpseDreamRando
-  + Curse Randomizer
-  + DarknessRandomizer
-  + Extra Rando
-  + Fishing
-  + FlowerRandomizer
-  + GodhomeRandomizer
-  + Lore Randomizer
-  + MoreLocations
-  + MoreStags
-  + RandoPlus
-  + RandoSettingsManager
-  + RgbRando
-  + Rope Rando
-  + TheGloryOfBeingAFoolRandomizer
-  + YetAnotherRandoConnection
+- Description: Removes the four blockades in the Infected Crossroads.
 - Tags
   + Gameplay
   + LLM-Assisted
@@ -122,15 +94,6 @@
 - Tags
   + Gameplay
   + LLM-Assisted
-
-### SuperUltrawideHUD
-
-- Description: HUD and menu layout fixes for 32:9 super-ultrawide screens only (e.g. 5120x1440). Moves the HUD to the screen edge, makes inventory, map, charms, journal, shop and pause menus use the full width. Every fix has its own On/Off switch. Requires WideCamera.
-- Dependencies
-  + WideCamera
-- Tags
-  + LLM-Assisted
-  + Utility
 
 ### Unsteady Body
 
@@ -163,7 +126,7 @@
 
 ### Architect
 
-- Version: 3.40.2.0 -> 3.42.0.1
+- Version: 3.40.2.1 -> 3.42.0.1
 
 ### BugPrince
 
@@ -176,10 +139,6 @@
 ### GodSeekerPlus
 
 - Version: 0.25.0.0 -> 0.26.0.0
-
-### GodhomeQoL
-
-- Version: 2.0.0.0 -> 2.1.0.0
 
 ### HKMP.MoreTeams
 
@@ -195,6 +154,10 @@
 ### HKMP.Timer
 
 - Version: 1.1.0.0 -> 1.2.0.1
+
+### Hollow Knight 8-Player Co-op
+
+- Version: 0.11.2.0 -> 0.11.3.0
 
 ### HollowKnightTAS
 
@@ -213,30 +176,21 @@
 
 ### MoreStags
 
-- Version: 1.1.2.5 -> 1.1.2.9
+- Version: 1.1.2.6 -> 1.1.2.10
 
 ### QoL
 
 - Version: 4.9.0.0 -> 4.10.0.0
 
-### RandoMapCore
-
-- Version: 1.0.19.0 -> 1.0.20.0
-
-### RandoMapMod
-
-- Version: 3.6.8.0 -> 3.6.9.0
-
-### ReplayLogger
-
-- Version: 2.0.0.1 -> 2.0.0.2
-
 ### Stumble
 
-- Version: 0.1.0.0 -> 0.2.0.0
+- Version: 0.2.0.0 -> 0.4.0.0
 - Description
-  + Old: The Knight is a little clumsy: every so often while running, they trip, fall flat on their face, and have to pick themselves back up.
-  + New: The Knight is a little clumsy: every so often while running, they trip, fall flat on their face, and have to pick themselves back up. With the Mantis Claw, they sometimes lose their grip on walls too.
+  + Old: The Knight is a little clumsy: every so often while running, they trip, fall flat on their face, and have to pick themselves back up. With the Mantis Claw, they sometimes lose their grip on walls too.
+  + New: The Knight is a little clumsy: they trip while running, slip off walls, and have to pick themselves back up. With HKMP, friends can help.
+- Integrations
+  + Added
+    - HKMP
 
 ### UltimateChickenKnight
 

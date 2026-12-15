@@ -1,6 +1,3 @@
-ItemReveal
-NightmareAccess
-SuperUltrawideHUD
 Back Dash
 CreatureSpawner
 ParryMod
@@ -12,3 +9,6 @@ CustomMenuBackground
 HKMP.SharedGeo
 CinematicAspect
 AspectRatioFixes
+CompanionMod
+HollowPixelizer
+OpenCrossroads
