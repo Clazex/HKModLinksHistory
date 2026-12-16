@@ -45,3 +45,5 @@ OpenCrossroads
 ParryMod
 Stumble
 Unsteady Body
+CustomMenuBackground
+QuirrelBoss

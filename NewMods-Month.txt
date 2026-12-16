@@ -12,3 +12,4 @@ AspectRatioFixes
 CompanionMod
 HollowPixelizer
 OpenCrossroads
+QuirrelBoss

@@ -2622,14 +2622,16 @@
     "repository": "https://github.com/homothetyhk/CustomLogicInjector/"
   },
   "CustomMenuBackground": {
-    "description": "Replaces the main menu background with your own images. Put them in the mod's images folder and pick one (or random) in Options > Mods.",
-    "version": "0.2.0.0",
+    "description": "Adds your own images as menu styles in Extras > Menu Style. Put them in the mod's images folder and restart the game.",
+    "version": "1.0.1.0",
     "links": {
       "type": "universal",
-      "sha256": "E627AA277DAB0515A82280872716C65C92473026D2266846D45800BF3823C7EC",
-      "url": "https://github.com/sergiarjogo-prog/CustomMenuBackgroundImages/releases/download/v1.0.0/CustomMenuBackgroundImages.zip"
+      "sha256": "B1773DB687E68C71269E48A6384FE204977D697F01D1DD9EC66D4CF8E0865666",
+      "url": "https://github.com/sergiarjogo-prog/CustomMenuBackgroundImages/releases/download/v1.0.1/CustomMenuBackground.zip"
     },
-    "dependencies": [],
+    "dependencies": [
+      "SFCore"
+    ],
     "repository": "https://github.com/sergiarjogo-prog/CustomMenuBackgroundImages",
     "issues": "https://github.com/sergiarjogo-prog/CustomMenuBackgroundImages/issues",
     "tags": [
@@ -9853,6 +9855,26 @@
     "repository": "https://github.com/AngelSassin/QuirrelBoat",
     "tags": [
       "Gameplay"
+    ]
+  },
+  "QuirrelBoss": {
+    "description": "Adds a dream boss fight against Quirrel, accessible from the Blue Lake, the Hall of Gods and the Pantheon of Hallownest.",
+    "version": "1.6.1.0",
+    "links": {
+      "type": "universal",
+      "sha256": "BB6550915753DE5C4E88DCD05F5F1D778EA015D9D9643CCB1EB637B4E82B62F7",
+      "url": "https://github.com/gao94612/QuirrelBoss/releases/download/v1.6.1/QuirrelBoss.zip"
+    },
+    "dependencies": [
+      "More Godhome Space"
+    ],
+    "repository": "https://github.com/gao94612/QuirrelBoss",
+    "tags": [
+      "Boss",
+      "LLM-Assisted"
+    ],
+    "authors": [
+      "gao94612"
     ]
   },
   "QuirrelFlower": {

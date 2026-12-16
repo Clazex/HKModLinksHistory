@@ -54,7 +54,9 @@
 
 ### CustomMenuBackground
 
-- Description: Replaces the main menu background with your own images. Put them in the mod&#x27;s images folder and pick one (or random) in Options &gt; Mods.
+- Description: Adds your own images as menu styles in Extras &gt; Menu Style. Put them in the mod&#x27;s images folder and restart the game.
+- Dependencies
+  + SFCore
 - Tags
   + Cosmetic
   + LLM-Assisted
@@ -93,6 +95,15 @@
   + SFCore
 - Tags
   + Gameplay
+  + LLM-Assisted
+
+### QuirrelBoss
+
+- Description: Adds a dream boss fight against Quirrel, accessible from the Blue Lake, the Hall of Gods and the Pantheon of Hallownest.
+- Dependencies
+  + More Godhome Space
+- Tags
+  + Boss
   + LLM-Assisted
 
 ### Unsteady Body

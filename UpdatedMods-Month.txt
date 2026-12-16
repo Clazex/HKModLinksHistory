@@ -31,3 +31,4 @@ MoreStags
 ParryMod
 Stumble
 Unsteady Body
+CustomMenuBackground
