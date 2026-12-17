@@ -1,4 +1,3 @@
-AspectRatioFixes
 CompanionMod
 HollowPixelizer
 OpenCrossroads
