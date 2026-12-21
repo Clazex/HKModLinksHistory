@@ -1316,6 +1316,27 @@
       "Plutz"
     ]
   },
+  "BossTimer": {
+    "description": "An HKTimer addon to time boss fights in the Hall of Gods. Check ReadMe for supported fights.",
+    "version": "1.1.0.0",
+    "links": {
+      "type": "universal",
+      "sha256": "AF718EC20F3DA22DA5D1CEB8F3A10C9FF5608C5650D04A4353A846E5E5E976CB",
+      "url": "https://github.com/Genio250/HK-Boss-Timer/releases/download/v1.1/Boss.Timer.zip"
+    },
+    "dependencies": [
+      "HKTimer",
+      "Satchel"
+    ],
+    "repository": "https://github.com/Genio250/HK-Boss-Timer",
+    "issues": "https://github.com/Genio250/HK-Boss-Timer/issues",
+    "tags": [
+      "Gameplay"
+    ],
+    "authors": [
+      "Genio250"
+    ]
+  },
   "Breakable Wall Randomizer": {
     "description": "A Hollow Knight Randomizer add-on for breakable walls.",
     "version": "4.1.4.0",
@@ -3630,11 +3651,11 @@
   },
   "EnchantedMask": {
     "description": "Adds new powerups called Glyphs, which can be purchased from the Mask maker.",
-    "version": "1.5.1.0",
+    "version": "1.5.2.0",
     "links": {
       "type": "universal",
-      "sha256": "D2C9CADC674BDD169688F920ABC2CBCE70F3C799EE1996324F18BCF83B146581",
-      "url": "https://github.com/danielstegink/HollowKnight.EnchantedMask/releases/download/1.5.1.0/EnchantedMask.zip"
+      "sha256": "C24E1FE63612F271DD339D78C0072C1DE27CE0202E61B88531649A43B7B1077B",
+      "url": "https://github.com/danielstegink/HollowKnight.EnchantedMask/releases/download/1.5.2.0/EnchantedMask.zip"
     },
     "dependencies": [
       "DanielSteginkUtils",
@@ -6643,6 +6664,19 @@
     "authors": [
       "Chamie"
     ]
+  },
+  "Insane Radiance": {
+    "description": "Insane Radiance",
+    "version": "1.0.0.0",
+    "links": {
+      "type": "universal",
+      "sha256": "4AB52DD720969566420988BF7C77DF48FF63A29DCB46DDA7E8E73C536924DC24",
+      "url": "https://github.com/Coyke010/Insane-Radiance/releases/download/v1.0.0/INSANE.zip"
+    },
+    "dependencies": [
+      "Satchel"
+    ],
+    "repository": "https://github.com/Coyke010/Insane-Radiance"
   },
   "Instawings Helper": {
     "description": "Assign a spare key to fully imitate one of your existing binds. 3 bindable pairs. Helpful for instawings!",
@@ -9859,11 +9893,11 @@
   },
   "QuirrelBoss": {
     "description": "Adds a dream boss fight against Quirrel, accessible from the Blue Lake, the Hall of Gods and the Pantheon of Hallownest.",
-    "version": "1.6.1.0",
+    "version": "1.7.0.0",
     "links": {
       "type": "universal",
-      "sha256": "BB6550915753DE5C4E88DCD05F5F1D778EA015D9D9643CCB1EB637B4E82B62F7",
-      "url": "https://github.com/gao94612/QuirrelBoss/releases/download/v1.6.1/QuirrelBoss.zip"
+      "sha256": "3D741EAEC7B836367CB2502AADEBB9B1EA96A2A48971BE8558B5D5FD950FCED7",
+      "url": "https://github.com/gao94612/QuirrelBoss/releases/download/v1.7.0/QuirrelBoss.zip"
     },
     "dependencies": [
       "More Godhome Space"
@@ -12522,24 +12556,6 @@
     ],
     "authors": [
       "Mimijackz"
-    ]
-  },
-  "U-tils": {
-    "description": "Utilities by and for U-tale",
-    "version": "0.0.0.1",
-    "links": {
-      "type": "universal",
-      "sha256": "470288D1496E4EE588E8DC2C30347685257EE956F1C7AAAAE1E99C3D8CBE7A76",
-      "url": "https://github.com/U-tale/U-tils/releases/download/v2/U_tils.2.zip"
-    },
-    "dependencies": [],
-    "repository": "https://github.com/U-tale/U-tils",
-    "issues": "https://github.com/U-tale/U-tils/issues",
-    "tags": [
-      "Utility"
-    ],
-    "authors": [
-      "U-tale"
     ]
   },
   "UltimateChickenKnight": {

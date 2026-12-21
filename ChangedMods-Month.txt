@@ -1,8 +1,3 @@
-Back Dash
-CreatureSpawner
-MapChanger
-MoreStags
-ParryMod
 MoreStags
 core.GMIC
 Architect
@@ -45,4 +40,8 @@ ParryMod
 Stumble
 Unsteady Body
 CustomMenuBackground
+QuirrelBoss
+BossTimer
+EnchantedMask
+Insane Radiance
 QuirrelBoss

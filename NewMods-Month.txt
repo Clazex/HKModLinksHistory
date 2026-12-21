@@ -1,6 +1,3 @@
-Back Dash
-CreatureSpawner
-ParryMod
 core.GMIC
 Baseball Minigame
 Unsteady Body
@@ -13,3 +10,5 @@ CompanionMod
 HollowPixelizer
 OpenCrossroads
 QuirrelBoss
+BossTimer
+Insane Radiance

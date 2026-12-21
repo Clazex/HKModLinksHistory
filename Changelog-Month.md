@@ -12,13 +12,6 @@
   + LLM-Assisted
   + Utility
 
-### Back Dash
-
-- Description: Brings back the cut beta back dash: dash backwards without turning around, also as a shadow dash.
-- Tags
-  + Gameplay
-  + LLM-Assisted
-
 ### Baseball Minigame
 
 - Description: Somebody left a baseball bat by the well in Dirtmouth, and Hornet has agreed to pitch. Hit home runs from Greenpath to the Path of Pain for relics (and Randomizer 4 checks).
@@ -27,6 +20,15 @@
 - Tags
   + Gameplay
   + LLM-Assisted
+
+### BossTimer
+
+- Description: An HKTimer addon to time boss fights in the Hall of Gods. Check ReadMe for supported fights.
+- Dependencies
+  + HKTimer
+  + Satchel
+- Tags
+  + Gameplay
 
 ### CompanionMod
 
@@ -43,14 +45,6 @@
 - Tags
   + Gameplay
   + LLM-Assisted
-
-### CreatureSpawner
-
-- Description: Spawn any creature or boss anywhere with a hotkey (Ctrl by default; changeable in Mods &gt; Creature Spawner).
-- Tags
-  + Boss
-  + LLM-Assisted
-  + Utility
 
 ### CustomMenuBackground
 
@@ -81,18 +75,15 @@
   + Cosmetic
   + LLM-Assisted
 
+### Insane Radiance
+
+- Description: Insane Radiance
+- Dependencies
+  + Satchel
+
 ### OpenCrossroads
 
 - Description: Removes the four blockades in the Infected Crossroads.
-- Tags
-  + Gameplay
-  + LLM-Assisted
-
-### ParryMod
-
-- Description: Sekiro-inspired parry with hand-drawn animations, custom sounds and boss reactions. Adds Shinobi&#x27;s Charm.
-- Dependencies
-  + SFCore
 - Tags
   + Gameplay
   + LLM-Assisted
@@ -131,6 +122,7 @@
 ## Removed mods
 
 - OneShot PvP
+- U-tils
 
 
 ## Updated mods
@@ -139,6 +131,10 @@
 
 - Version: 3.40.2.1 -> 3.42.0.1
 
+### Back Dash
+
+- Version: 1.0.0.0 -> 1.0.1.0
+
 ### BugPrince
 
 - Version: 1.5.4.0 -> 1.5.5.0
@@ -146,6 +142,10 @@
 ### Charm Rebalanced
 
 - Version: 3.0.7.0 -> 3.0.9.0
+
+### EnchantedMask
+
+- Version: 1.5.1.0 -> 1.5.2.0
 
 ### GodSeekerPlus
 
@@ -181,13 +181,13 @@
   + Added
     - FStats
 
-### MapChanger
-
-- Version: 1.3.11.0 -> 1.3.12.0
-
 ### MoreStags
 
-- Version: 1.1.2.6 -> 1.1.2.10
+- Version: 1.1.2.7 -> 1.1.2.10
+
+### ParryMod
+
+- Version: 1.0.0.0 -> 1.0.3.0
 
 ### Stumble
 

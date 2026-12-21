@@ -1,4 +1,3 @@
-CompanionMod
-HollowPixelizer
-OpenCrossroads
 QuirrelBoss
+BossTimer
+Insane Radiance

@@ -1,5 +1,3 @@
-MapChanger
-MoreStags
 MoreStags
 Architect
 HKMP.MoreTeams
@@ -31,3 +29,5 @@ ParryMod
 Stumble
 Unsteady Body
 CustomMenuBackground
+EnchantedMask
+QuirrelBoss
