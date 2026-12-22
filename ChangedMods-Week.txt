@@ -1,5 +1,3 @@
-CustomMenuBackground
-QuirrelBoss
 BossTimer
 EnchantedMask
 Insane Radiance

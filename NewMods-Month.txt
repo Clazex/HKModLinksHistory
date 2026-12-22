@@ -1,4 +1,3 @@
-core.GMIC
 Baseball Minigame
 Unsteady Body
 CosmicClone

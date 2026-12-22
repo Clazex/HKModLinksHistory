@@ -1,3 +1,2 @@
-QuirrelBoss
 BossTimer
 Insane Radiance
