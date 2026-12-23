@@ -97,6 +97,13 @@
   + Boss
   + LLM-Assisted
 
+### RedKnight
+
+- Description: A mod which literally just makes the Knight red
+- Tags
+  + Gameplay
+  + Joke
+
 ### Unsteady Body
 
 - Description: Steady Body has a second side. Turn it over at a bench and every nail strike sends the Knight flying: backwards, skywards, and into places they were never meant to reach.
@@ -136,6 +143,10 @@
 ### EnchantedMask
 
 - Version: 1.5.1.0 -> 1.5.2.0
+
+### Fake Peppino
+
+- Version: 1.2.0.1 -> 1.2.0.2
 
 ### GodSeekerPlus
 

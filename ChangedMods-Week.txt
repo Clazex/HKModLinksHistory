@@ -2,3 +2,5 @@ BossTimer
 EnchantedMask
 Insane Radiance
 QuirrelBoss
+Fake Peppino
+RedKnight

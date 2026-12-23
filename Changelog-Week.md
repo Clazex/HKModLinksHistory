@@ -18,6 +18,13 @@
 - Dependencies
   + Satchel
 
+### RedKnight
+
+- Description: A mod which literally just makes the Knight red
+- Tags
+  + Gameplay
+  + Joke
+
 
 ## Removed mods
 
@@ -29,6 +36,10 @@
 ### EnchantedMask
 
 - Version: 1.5.1.0 -> 1.5.2.0
+
+### Fake Peppino
+
+- Version: 1.2.0.1 -> 1.2.0.2
 
 ### QuirrelBoss
 
