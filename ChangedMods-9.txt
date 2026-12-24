@@ -1,9 +1,2 @@
-Back Dash
-CompanionMod
-Hollow Knight 8-Player Co-op
-HollowPixelizer
-MoreStags
-OpenCrossroads
-ParryMod
-Stumble
-Unsteady Body
+CustomMenuBackground
+QuirrelBoss
