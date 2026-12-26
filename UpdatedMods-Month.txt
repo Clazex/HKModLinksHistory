@@ -31,3 +31,6 @@ CustomMenuBackground
 EnchantedMask
 QuirrelBoss
 Fake Peppino
+Architect
+CompanionMod
+HKMP.Rounds

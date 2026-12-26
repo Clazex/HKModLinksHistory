@@ -508,11 +508,11 @@
   },
   "Architect": {
     "description": "A Hollow Knight level editor mod, easily make and share custom levels with an in-game level editor and level sharer.",
-    "version": "3.42.0.1",
+    "version": "3.42.1.0",
     "links": {
       "type": "universal",
-      "sha256": "26575F01D9BF3712EEEC2A2814B116FEE108EFCE48D5E4BB3AD0557F6F340ED9",
-      "url": "https://github.com/cometcake575/Architect-HK/releases/download/3.42.0.1/Architect.zip"
+      "sha256": "7155A778A6789A9A5C76BD51B7D686C401DAC2E712AA6BF376DA786140DDB176",
+      "url": "https://github.com/cometcake575/Architect-HK/releases/download/3.42.1.0/Architect.zip"
     },
     "dependencies": [
       "FsmMaster",
@@ -848,6 +848,30 @@
     },
     "dependencies": [],
     "repository": "https://github.com/homothetyhk/HollowKnight.BenchwarpMod/"
+  },
+  "BenchwarpInAtlas": {
+    "description": "Travel to previously used benches from the world map with the mouse or controller. Optionally uses MapChanger icons.",
+    "version": "3.1.0.0",
+    "links": {
+      "type": "universal",
+      "sha256": "AADEB93811B7A643F175CECF9CE47F555A232E1AE7A3845A8AAD8FE1A14FCA16",
+      "url": "https://raw.githubusercontent.com/EastsCloud/hollow-knight-benchwarp-in-atlas/5cf98a034fcb435643f1c609554bdd30bcaa50bb/BenchwarpInAtlas.dll"
+    },
+    "dependencies": [
+      "CursorInInventory"
+    ],
+    "repository": "https://github.com/EastsCloud/hollow-knight-benchwarp-in-atlas",
+    "issues": "https://github.com/EastsCloud/hollow-knight-benchwarp-in-atlas/issues",
+    "integrations": [
+      "MapChanger"
+    ],
+    "tags": [
+      "Gameplay",
+      "LLM-Assisted"
+    ],
+    "authors": [
+      "EastsCloud"
+    ]
   },
   "BenchwarpSpoilerCloak": {
     "description": "A Benchwarp add-on that hides yet-to-be-visited bench names in the menu.",
@@ -1938,6 +1962,25 @@
       "Stratos"
     ]
   },
+  "CloseInventoryFix": {
+    "description": "Hold B or F9 for 1.2 seconds to request a normal close when the inventory is stuck open.",
+    "version": "1.0.0.0",
+    "links": {
+      "type": "universal",
+      "sha256": "A7EE704A09FE3AF55816F2890B17AFEFA63F8F10A46ED630BE8DFB745DB5FCD2",
+      "url": "https://raw.githubusercontent.com/EastsCloud/hollow-knight-close-inventory-fix/b28bc12443c3b377f3364b5a91bf05f4197ffa2f/CloseInventoryFix.dll"
+    },
+    "dependencies": [],
+    "repository": "https://github.com/EastsCloud/hollow-knight-close-inventory-fix",
+    "issues": "https://github.com/EastsCloud/hollow-knight-close-inventory-fix/issues",
+    "tags": [
+      "LLM-Assisted",
+      "Utility"
+    ],
+    "authors": [
+      "EastsCloud"
+    ]
+  },
   "CollectorGlitchRemover": {
     "description": "Prevents the \"insta-grab\" and \"sticky feet\" Collector glitches.",
     "version": "1.3.0.0",
@@ -2037,13 +2080,15 @@
   },
   "CompanionMod": {
     "description": "A party of up to four companions that follow you and fight in Hollow Knight: Knight clones with your abilities, or Hornet.",
-    "version": "1.3.0.0",
+    "version": "1.4.0.0",
     "links": {
       "type": "universal",
-      "sha256": "3BE3C8DC10F1D28C6323EC10634DB27224436583F9E1FB1C40CA3B6D02B97A02",
-      "url": "https://github.com/Codingdell/HollowKnight.CompanionMod/releases/download/v1.3.0/CompanionMod.zip"
+      "sha256": "20CE1E746DB01CBFF12B189AD81F39421FE1EFE6F8EB4DC0BFAF9B7C8172B2DD",
+      "url": "https://github.com/Codingdell/HollowKnight.CompanionMod/releases/download/v1.4.0/CompanionMod.zip"
     },
-    "dependencies": [],
+    "dependencies": [
+      "Satchel"
+    ],
     "repository": "https://github.com/Codingdell/HollowKnight.CompanionMod",
     "issues": "https://github.com/Codingdell/HollowKnight.CompanionMod/issues",
     "integrations": [
@@ -2447,6 +2492,25 @@
     ],
     "authors": [
       "SFGrenade"
+    ]
+  },
+  "CursorInInventory": {
+    "description": "Adds mouse navigation, charm selection, journal scrolling and map dragging to the inventory.",
+    "version": "2.0.0.0",
+    "links": {
+      "type": "universal",
+      "sha256": "0124AB48496D91938FC51BEC40B18A12900692EF107154E40D33CE71CF48B8F9",
+      "url": "https://raw.githubusercontent.com/EastsCloud/hollow-knight-cursor-in-inventory/cc8e92367e0dc2272ad5d048f15bf856d6c9d596/CursorInInventory.dll"
+    },
+    "dependencies": [],
+    "repository": "https://github.com/EastsCloud/hollow-knight-cursor-in-inventory",
+    "issues": "https://github.com/EastsCloud/hollow-knight-cursor-in-inventory/issues",
+    "tags": [
+      "Accessibility",
+      "LLM-Assisted"
+    ],
+    "authors": [
+      "EastsCloud"
     ]
   },
   "Custom Knight": {
@@ -5571,6 +5635,30 @@
     ],
     "repository": "https://github.com/MorozicH20/Hkmp.CheckSave/"
   },
+  "HKMP.ItemSync": {
+    "description": "An HKMP addon that syncs items and world progress across a room or within each team, with optional shared saves.",
+    "version": "1.0.0.0",
+    "links": {
+      "type": "universal",
+      "sha256": "4E13410097895AB4F3C6E9EAD0684940A39B568D82D708D126DA4472D4B9B1AB",
+      "url": "https://github.com/aristocrat27/HKMP.ItemSync/releases/download/Release/HKMP.ItemSync.zip"
+    },
+    "dependencies": [
+      "HKMP",
+      "ItemChanger"
+    ],
+    "repository": "https://github.com/aristocrat27/HKMP.ItemSync",
+    "integrations": [
+      "HKMP.MoreTeams"
+    ],
+    "tags": [
+      "LLM-Assisted",
+      "Utility"
+    ],
+    "authors": [
+      "Aristocrat"
+    ]
+  },
   "HKMP.List": {
     "description": "An HKMP addon for displaying the player list and managing host settings.",
     "version": "1.1.0.0",
@@ -5589,6 +5677,7 @@
     ],
     "tags": [
       "Accessibility",
+      "LLM-Assisted",
       "Utility"
     ],
     "authors": [
@@ -5625,6 +5714,7 @@
     ],
     "tags": [
       "Accessibility",
+      "LLM-Assisted",
       "Utility"
     ],
     "authors": [
@@ -5633,11 +5723,11 @@
   },
   "HKMP.Rounds": {
     "description": "An HKMP addon that adds a round-based system, automatic round starts, and PvP win statistics.",
-    "version": "2.0.1.1",
+    "version": "2.1.1.1",
     "links": {
       "type": "universal",
-      "sha256": "0C762D92DAA92ED1582E53D50955ABBEA797790752104853FCF5B59A9CE4B563",
-      "url": "https://github.com/aristocrat27/HKMP.Rounds/releases/download/2.0.1.1/HKMP.Rounds.zip"
+      "sha256": "3D0F7EB644ECD7EB84086BA3DD9644FE07FFB037246680647EE2B17508085804",
+      "url": "https://github.com/aristocrat27/HKMP.Rounds/releases/download/2.1.1.1/HKMP.Rounds.zip"
     },
     "dependencies": [
       "HKMP",
@@ -5646,6 +5736,7 @@
     "repository": "https://github.com/aristocrat27/HKMP.Rounds",
     "tags": [
       "Gameplay",
+      "LLM-Assisted",
       "Utility"
     ],
     "authors": [
@@ -5671,6 +5762,7 @@
     ],
     "tags": [
       "Accessibility",
+      "LLM-Assisted",
       "Utility"
     ],
     "authors": [
@@ -5694,6 +5786,7 @@
     ],
     "tags": [
       "Accessibility",
+      "LLM-Assisted",
       "Utility"
     ],
     "authors": [
@@ -5715,6 +5808,7 @@
     "repository": "https://github.com/aristocrat27/HKMP.Timer",
     "tags": [
       "Accessibility",
+      "LLM-Assisted",
       "Utility"
     ],
     "authors": [
@@ -5985,6 +6079,31 @@
       "Mulhima",
       "RedFrog",
       "Zickles"
+    ]
+  },
+  "HallownestPlus": {
+    "description": "Adds three new charms, two new abilities and charm combos to find in Hallownest. Can be used with the randomizer.",
+    "version": "1.11.0.0",
+    "links": {
+      "type": "universal",
+      "sha256": "119ED3F96D4F5FB4FD3F4CE8B06AAFC4E06A225FB0BBF5B14344CA10760172E1",
+      "url": "https://github.com/Dexter2Kylo/HallownestPlus/releases/download/v1.11.0/HallownestPlus.zip"
+    },
+    "dependencies": [
+      "SFCore"
+    ],
+    "repository": "https://github.com/Dexter2Kylo/HallownestPlus",
+    "issues": "https://github.com/Dexter2Kylo/HallownestPlus/issues",
+    "integrations": [
+      "Randomizer 4"
+    ],
+    "tags": [
+      "Charm",
+      "Gameplay",
+      "LLM-Assisted"
+    ],
+    "authors": [
+      "Dexter2Kylo"
     ]
   },
   "HallownestWayfinder": {
@@ -8470,6 +8589,25 @@
     "repository": "https://github.com/flibber-hk/HollowKnight.MylaFlower/",
     "integrations": [
       "Randomizer 4"
+    ]
+  },
+  "Mythical Infinity Boss": {
+    "description": "A harder new version of Infinity.",
+    "version": "3.0.0.0",
+    "links": {
+      "type": "universal",
+      "sha256": "815BB82AF0F11280FAB4511AF82CA910CD1F38E9316EB1152958A54173F1A0FB",
+      "url": "https://github.com/Rotaelis/MYTHICAL-INFINITY/releases/download/3.0.0/MYTHICAL.INFINITY.dll"
+    },
+    "dependencies": [
+      "Vasi"
+    ],
+    "repository": "https://github.com/Rotaelis/MYTHICAL-INFINITY",
+    "tags": [
+      "Boss"
+    ],
+    "authors": [
+      "Rotaelis"
     ]
   },
   "Mythril Soul": {
@@ -12087,7 +12225,7 @@
     "version": "1.0.1.0",
     "links": {
       "type": "universal",
-      "sha256": "B58857802574414137AF9D29FCDE3692F7DC6D30EF55063BAFF00DE853B22D15",
+      "sha256": "485BA5FCF42A21BFB6292D5F183516D40A706139749B01104C912CF2D5C1A90C",
       "url": "https://github.com/BobbyTheCatfish/HKMP.SyncDreamShield/releases/download/0.1.0/SyncDreamShield.zip"
     },
     "dependencies": [

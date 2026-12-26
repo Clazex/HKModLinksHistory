@@ -21,6 +21,17 @@
   + Gameplay
   + LLM-Assisted
 
+### BenchwarpInAtlas
+
+- Description: Travel to previously used benches from the world map with the mouse or controller. Optionally uses MapChanger icons.
+- Dependencies
+  + CursorInInventory
+- Integrations
+  + MapChanger
+- Tags
+  + Gameplay
+  + LLM-Assisted
+
 ### BossTimer
 
 - Description: An HKTimer addon to time boss fights in the Hall of Gods. Check ReadMe for supported fights.
@@ -30,9 +41,18 @@
 - Tags
   + Gameplay
 
+### CloseInventoryFix
+
+- Description: Hold B or F9 for 1.2 seconds to request a normal close when the inventory is stuck open.
+- Tags
+  + LLM-Assisted
+  + Utility
+
 ### CompanionMod
 
 - Description: A party of up to four companions that follow you and fight in Hollow Knight: Knight clones with your abilities, or Hornet.
+- Dependencies
+  + Satchel
 - Integrations
   + Custom Knight
 - Tags
@@ -46,6 +66,13 @@
   + Gameplay
   + LLM-Assisted
 
+### CursorInInventory
+
+- Description: Adds mouse navigation, charm selection, journal scrolling and map dragging to the inventory.
+- Tags
+  + Accessibility
+  + LLM-Assisted
+
 ### CustomMenuBackground
 
 - Description: Adds your own images as menu styles in Extras &gt; Menu Style. Put them in the mod&#x27;s images folder and restart the game.
@@ -54,6 +81,18 @@
 - Tags
   + Cosmetic
   + LLM-Assisted
+
+### HKMP.ItemSync
+
+- Description: An HKMP addon that syncs items and world progress across a room or within each team, with optional shared saves.
+- Dependencies
+  + HKMP
+  + ItemChanger
+- Integrations
+  + HKMP.MoreTeams
+- Tags
+  + LLM-Assisted
+  + Utility
 
 ### HKMP.SharedGeo
 
@@ -66,7 +105,20 @@
   + HKMP.MoreTeams
 - Tags
   + Accessibility
+  + LLM-Assisted
   + Utility
+
+### HallownestPlus
+
+- Description: Adds three new charms, two new abilities and charm combos to find in Hallownest. Can be used with the randomizer.
+- Dependencies
+  + SFCore
+- Integrations
+  + Randomizer 4
+- Tags
+  + Charm
+  + Gameplay
+  + LLM-Assisted
 
 ### HollowPixelizer
 
@@ -80,6 +132,14 @@
 - Description: Insane Radiance
 - Dependencies
   + Satchel
+
+### Mythical Infinity Boss
+
+- Description: A harder new version of Infinity.
+- Dependencies
+  + Vasi
+- Tags
+  + Boss
 
 ### OpenCrossroads
 
@@ -126,7 +186,7 @@
 
 ### Architect
 
-- Version: 3.40.2.1 -> 3.42.0.1
+- Version: 3.40.2.1 -> 3.42.1.0
 
 ### Back Dash
 
@@ -155,17 +215,26 @@
 ### HKMP.MoreTeams
 
 - Version: 1.0.0.0 -> 1.0.1.1
+- Tags
+  + Removed
+    - LLM-Assisted
 
 ### HKMP.Rounds
 
-- Version: 1.2.0.0 -> 2.0.1.1
+- Version: 1.2.0.0 -> 2.1.1.1
 - Dependencies
   + Added
     - Satchel
+- Tags
+  + Removed
+    - LLM-Assisted
 
 ### HKMP.Timer
 
 - Version: 1.1.0.0 -> 1.2.0.1
+- Tags
+  + Removed
+    - LLM-Assisted
 
 ### Hollow Knight 8-Player Co-op
 
