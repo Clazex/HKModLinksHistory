@@ -5637,11 +5637,11 @@
   },
   "HKMP.ItemSync": {
     "description": "An HKMP addon that syncs items and world progress across a room or within each team, with optional shared saves.",
-    "version": "1.0.0.0",
+    "version": "1.0.1.1",
     "links": {
       "type": "universal",
-      "sha256": "4E13410097895AB4F3C6E9EAD0684940A39B568D82D708D126DA4472D4B9B1AB",
-      "url": "https://github.com/aristocrat27/HKMP.ItemSync/releases/download/Release/HKMP.ItemSync.zip"
+      "sha256": "390209263C4D334FCAD6A8DD5D54BF6C4417BAD73948E65F4C23A72340ADEFFD",
+      "url": "https://github.com/aristocrat27/HKMP.ItemSync/releases/download/1.0.1.1/HKMP.ItemSync.zip"
     },
     "dependencies": [
       "HKMP",
@@ -5699,11 +5699,11 @@
   },
   "HKMP.MoreTeams": {
     "description": "An HKMP addon that adds 8 additional teams and the ability to create custom ones.",
-    "version": "1.0.1.1",
+    "version": "1.0.1.2",
     "links": {
       "type": "universal",
-      "sha256": "9637758EF2684204031C22593202A21C3B506C219D9899DF27F534C1D2811ACA",
-      "url": "https://github.com/aristocrat27/HKMP.MoreTeams/releases/download/1.0.1.1/HKMP.MoreTeams.zip"
+      "sha256": "73ABF2AE28F90CFF10EF4BEE44C451FAE847C454FDE2BE85B8B7BF84C7D6E21F",
+      "url": "https://github.com/aristocrat27/HKMP.MoreTeams/releases/download/1.0.1.2/HKMP.MoreTeams.zip"
     },
     "dependencies": [
       "HKMP"
@@ -5723,11 +5723,11 @@
   },
   "HKMP.Rounds": {
     "description": "An HKMP addon that adds a round-based system, automatic round starts, and PvP win statistics.",
-    "version": "2.1.1.1",
+    "version": "2.1.1.2",
     "links": {
       "type": "universal",
-      "sha256": "3D0F7EB644ECD7EB84086BA3DD9644FE07FFB037246680647EE2B17508085804",
-      "url": "https://github.com/aristocrat27/HKMP.Rounds/releases/download/2.1.1.1/HKMP.Rounds.zip"
+      "sha256": "E8D8C8A6EB69BE11380B3237CE05D0790B2D148C03C77AD2EE2EB1C9A7BC1A0C",
+      "url": "https://github.com/aristocrat27/HKMP.Rounds/releases/download/2.1.1.2/HKMP.Rounds.zip"
     },
     "dependencies": [
       "HKMP",
@@ -13195,6 +13195,26 @@
     ],
     "authors": [
       "SFGrenade"
+    ]
+  },
+  "VolleyballTamer": {
+    "description": "Reworks the Godhome God Tamer boss fight into a 2D action volleyball duel with Standard (3-phase) and Endless modes.",
+    "version": "1.0.0.0",
+    "links": {
+      "type": "universal",
+      "sha256": "8E853D3540FE4EA1C8D36AAFAD482A64192380F58A52B277A32BA7F9B1C690B9",
+      "url": "https://github.com/windplusflower/VolleyballTamer/releases/download/v1.0.0/VolleyballTamer.zip"
+    },
+    "dependencies": [],
+    "repository": "https://github.com/windplusflower/VolleyballTamer",
+    "issues": "https://github.com/windplusflower/VolleyballTamer/issues",
+    "tags": [
+      "Boss",
+      "Gameplay",
+      "LLM-Assisted"
+    ],
+    "authors": [
+      "Windflower"
     ]
   },
   "WanderersWisdom": {

@@ -1,7 +1,3 @@
-BossTimer
-EnchantedMask
-Insane Radiance
-QuirrelBoss
 Fake Peppino
 RedKnight
 Architect
@@ -13,3 +9,7 @@ HKMP.ItemSync
 HKMP.Rounds
 HallownestPlus
 Mythical Infinity Boss
+HKMP.ItemSync
+HKMP.MoreTeams
+HKMP.Rounds
+VolleyballTamer

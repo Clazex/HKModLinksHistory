@@ -1,6 +1,7 @@
-EnchantedMask
-QuirrelBoss
 Fake Peppino
 Architect
 CompanionMod
+HKMP.Rounds
+HKMP.ItemSync
+HKMP.MoreTeams
 HKMP.Rounds

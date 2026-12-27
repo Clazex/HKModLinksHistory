@@ -175,10 +175,17 @@
   + Gameplay
   + LLM-Assisted
 
+### VolleyballTamer
+
+- Description: Reworks the Godhome God Tamer boss fight into a 2D action volleyball duel with Standard (3-phase) and Endless modes.
+- Tags
+  + Boss
+  + Gameplay
+  + LLM-Assisted
+
 
 ## Removed mods
 
-- OneShot PvP
 - U-tils
 
 
@@ -186,7 +193,7 @@
 
 ### Architect
 
-- Version: 3.40.2.1 -> 3.42.1.0
+- Version: 3.41.0.0 -> 3.42.1.0
 
 ### Back Dash
 
@@ -214,24 +221,21 @@
 
 ### HKMP.MoreTeams
 
-- Version: 1.0.0.0 -> 1.0.1.1
+- Version: 1.0.1.0 -> 1.0.1.2
 - Tags
   + Removed
     - LLM-Assisted
 
 ### HKMP.Rounds
 
-- Version: 1.2.0.0 -> 2.1.1.1
-- Dependencies
-  + Added
-    - Satchel
+- Version: 2.0.0.0 -> 2.1.1.2
 - Tags
   + Removed
     - LLM-Assisted
 
 ### HKMP.Timer
 
-- Version: 1.1.0.0 -> 1.2.0.1
+- Version: 1.2.0.0 -> 1.2.0.1
 - Tags
   + Removed
     - LLM-Assisted
@@ -244,20 +248,13 @@
 
 - Version: 0.1.7.0 -> 1.2.5.0
 
-### Isma&#x27;s Embrace
-
-- Version: 1.0.1.0 -> 1.0.2.0
-- Integrations
-  + Added
-    - FStats
-
 ### MoreStags
 
 - Version: 1.1.2.8 -> 1.1.2.10
 
 ### ParryMod
 
-- Version: 1.0.0.0 -> 1.0.3.0
+- Version: 1.0.1.0 -> 1.0.3.0
 
 ### Stumble
 
@@ -271,9 +268,5 @@
 
 ### UltimateChickenKnight
 
-- Version: 4.0.12.0 -> 2.0.2.0
-
-### Wrong Gravity
-
-- Version: 1.0.0.9 -> 1.0.0.12
+- Version: 4.0.12.1 -> 2.0.2.0
 

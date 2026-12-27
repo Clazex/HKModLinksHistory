@@ -14,15 +14,6 @@
   + Gameplay
   + LLM-Assisted
 
-### BossTimer
-
-- Description: An HKTimer addon to time boss fights in the Hall of Gods. Check ReadMe for supported fights.
-- Dependencies
-  + HKTimer
-  + Satchel
-- Tags
-  + Gameplay
-
 ### CloseInventoryFix
 
 - Description: Hold B or F9 for 1.2 seconds to request a normal close when the inventory is stuck open.
@@ -61,12 +52,6 @@
   + Gameplay
   + LLM-Assisted
 
-### Insane Radiance
-
-- Description: Insane Radiance
-- Dependencies
-  + Satchel
-
 ### Mythical Infinity Boss
 
 - Description: A harder new version of Infinity.
@@ -82,10 +67,13 @@
   + Gameplay
   + Joke
 
+### VolleyballTamer
 
-## Removed mods
-
-- U-tils
+- Description: Reworks the Godhome God Tamer boss fight into a 2D action volleyball duel with Standard (3-phase) and Endless modes.
+- Tags
+  + Boss
+  + Gameplay
+  + LLM-Assisted
 
 
 ## Updated mods
@@ -101,22 +89,21 @@
   + Added
     - Satchel
 
-### EnchantedMask
-
-- Version: 1.5.1.0 -> 1.5.2.0
-
 ### Fake Peppino
 
 - Version: 1.2.0.1 -> 1.2.0.2
 
-### HKMP.Rounds
+### HKMP.MoreTeams
 
-- Version: 2.0.1.1 -> 2.1.1.1
+- Version: 1.0.1.1 -> 1.0.1.2
 - Tags
   + Removed
     - LLM-Assisted
 
-### QuirrelBoss
+### HKMP.Rounds
 
-- Version: 1.6.1.0 -> 1.7.0.0
+- Version: 2.0.1.1 -> 2.1.1.2
+- Tags
+  + Removed
+    - LLM-Assisted
 

@@ -1,4 +1,0 @@
-BossTimer
-EnchantedMask
-Insane Radiance
-QuirrelBoss
