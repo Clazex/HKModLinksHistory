@@ -3,26 +3,21 @@
 
 ## New mods
 
-### VolleyballTamer
+### HpSync
 
-- Description: Reworks the Godhome God Tamer boss fight into a 2D action volleyball duel with Standard (3-phase) and Endless modes.
+- Description: Co-op synchronization addon for HKMP: keeps enemy health, boss fights, lifts and several co-op mechanics in sync.
+- Dependencies
+  + HKMP
 - Tags
-  + Boss
   + Gameplay
-  + LLM-Assisted
 
 
 ## Updated mods
 
-### HKMP.ItemSync
+### HallownestPlus
 
-- Version: 1.0.0.0 -> 1.0.1.1
-
-### HKMP.MoreTeams
-
-- Version: 1.0.1.1 -> 1.0.1.2
-
-### HKMP.Rounds
-
-- Version: 2.1.1.1 -> 2.1.1.2
+- Version: 1.11.0.0 -> 1.12.0.0
+- Description
+  + Old: Adds three new charms, two new abilities and charm combos to find in Hallownest. Can be used with the randomizer.
+  + New: Adds four new charms, two new abilities and charm combos to find in Hallownest. Can be used with the randomizer.
 

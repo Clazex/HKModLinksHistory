@@ -1,9 +1,4 @@
-Architect
-BenchwarpInAtlas
-CloseInventoryFix
-CompanionMod
-CursorInInventory
 HKMP.ItemSync
+HKMP.MoreTeams
 HKMP.Rounds
-HallownestPlus
-Mythical Infinity Boss
+VolleyballTamer

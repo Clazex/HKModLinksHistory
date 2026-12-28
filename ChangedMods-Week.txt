@@ -13,3 +13,5 @@ HKMP.ItemSync
 HKMP.MoreTeams
 HKMP.Rounds
 VolleyballTamer
+HallownestPlus
+HpSync

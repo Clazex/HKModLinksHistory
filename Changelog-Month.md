@@ -110,7 +110,7 @@
 
 ### HallownestPlus
 
-- Description: Adds three new charms, two new abilities and charm combos to find in Hallownest. Can be used with the randomizer.
+- Description: Adds four new charms, two new abilities and charm combos to find in Hallownest. Can be used with the randomizer.
 - Dependencies
   + SFCore
 - Integrations
@@ -126,6 +126,14 @@
 - Tags
   + Cosmetic
   + LLM-Assisted
+
+### HpSync
+
+- Description: Co-op synchronization addon for HKMP: keeps enemy health, boss fights, lifts and several co-op mechanics in sync.
+- Dependencies
+  + HKMP
+- Tags
+  + Gameplay
 
 ### Insane Radiance
 
@@ -250,7 +258,7 @@
 
 ### MoreStags
 
-- Version: 1.1.2.8 -> 1.1.2.10
+- Version: 1.1.2.9 -> 1.1.2.10
 
 ### ParryMod
 

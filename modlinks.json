@@ -6082,12 +6082,12 @@
     ]
   },
   "HallownestPlus": {
-    "description": "Adds three new charms, two new abilities and charm combos to find in Hallownest. Can be used with the randomizer.",
-    "version": "1.11.0.0",
+    "description": "Adds four new charms, two new abilities and charm combos to find in Hallownest. Can be used with the randomizer.",
+    "version": "1.12.0.0",
     "links": {
       "type": "universal",
-      "sha256": "119ED3F96D4F5FB4FD3F4CE8B06AAFC4E06A225FB0BBF5B14344CA10760172E1",
-      "url": "https://github.com/Dexter2Kylo/HallownestPlus/releases/download/v1.11.0/HallownestPlus.zip"
+      "sha256": "85E5203D520376218A30CDC2316B7DE975079D8FB23B7A60BAE18132CE384247",
+      "url": "https://github.com/Dexter2Kylo/HallownestPlus/releases/download/v1.12.0/HallownestPlus.zip"
     },
     "dependencies": [
       "SFCore"
@@ -6479,6 +6479,26 @@
     "authors": [
       "Henpemaz",
       "Ruttie"
+    ]
+  },
+  "HpSync": {
+    "description": "Co-op synchronization addon for HKMP: keeps enemy health, boss fights, lifts and several co-op mechanics in sync.",
+    "version": "1.8.0.0",
+    "links": {
+      "type": "universal",
+      "sha256": "1F1A469BC9FD6603E69EE63C7DBBDB1628198FAD1CB023596176A6710688C16E",
+      "url": "https://github.com/Airon332/HollowKnightHpSync/releases/download/v1.8.0/HpSync-1.8.0-lumafly.zip"
+    },
+    "dependencies": [
+      "HKMP"
+    ],
+    "repository": "https://github.com/Airon332/HollowKnightHpSync",
+    "issues": "https://github.com/Airon332/HollowKnightHpSync/issues",
+    "tags": [
+      "Gameplay"
+    ],
+    "authors": [
+      "Airon332"
     ]
   },
   "HuKing": {

@@ -1,4 +1,3 @@
-MoreStags
 UltimateChickenKnight
 BugPrince
 Charm Rebalanced
@@ -29,3 +28,4 @@ HKMP.Rounds
 HKMP.ItemSync
 HKMP.MoreTeams
 HKMP.Rounds
+HallownestPlus

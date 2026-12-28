@@ -5,3 +5,4 @@ HKMP.Rounds
 HKMP.ItemSync
 HKMP.MoreTeams
 HKMP.Rounds
+HallownestPlus

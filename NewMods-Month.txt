@@ -19,3 +19,4 @@ HKMP.ItemSync
 HallownestPlus
 Mythical Infinity Boss
 VolleyballTamer
+HpSync
