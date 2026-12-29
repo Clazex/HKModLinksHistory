@@ -1,4 +1,3 @@
-RedKnight
 BenchwarpInAtlas
 CloseInventoryFix
 CursorInInventory

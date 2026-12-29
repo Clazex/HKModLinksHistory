@@ -68,13 +68,6 @@
 - Tags
   + Boss
 
-### RedKnight
-
-- Description: A mod which literally just makes the Knight red
-- Tags
-  + Gameplay
-  + Joke
-
 ### VolleyballTamer
 
 - Description: Reworks the Godhome God Tamer boss fight into a 2D action volleyball duel with Standard (3-phase) and Endless modes.
@@ -96,10 +89,6 @@
 - Dependencies
   + Added
     - Satchel
-
-### Fake Peppino
-
-- Version: 1.2.0.1 -> 1.2.0.2
 
 ### HKMP.MoreTeams
 

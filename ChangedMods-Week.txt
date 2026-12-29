@@ -1,5 +1,3 @@
-Fake Peppino
-RedKnight
 Architect
 BenchwarpInAtlas
 CloseInventoryFix
