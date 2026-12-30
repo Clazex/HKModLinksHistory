@@ -33,10 +33,12 @@
     <Manifest>
         <Name>CustomMenuBackground</Name>
         <DisplayName>Custom Menu Background</DisplayName>
-        <Description>Replaces the main menu background with your own images. Put them in the mod's images folder and pick one (or random) in Options > Mods.</Description>
-        <Version>0.2.0.0</Version>
-        <Link SHA256="e627aa277dab0515a82280872716c65c92473026d2266846d45800bf3823c7ec"><![CDATA[https://github.com/sergiarjogo-prog/CustomMenuBackgroundImages/releases/download/v1.0.0/CustomMenuBackgroundImages.zip]]></Link>
-        <Dependencies></Dependencies>
+        <Description>Adds your own images as menu styles in Extras &gt; Menu Style. Put them in the mod's images folder and restart the game.</Description>
+        <Version>1.0.1.0</Version>
+        <Link SHA256="B1773DB687E68C71269E48A6384FE204977D697F01D1DD9EC66D4CF8E0865666"><![CDATA[https://github.com/sergiarjogo-prog/CustomMenuBackgroundImages/releases/download/v1.0.1/CustomMenuBackground.zip]]></Link>
+        <Dependencies>
+            <Dependency>SFCore</Dependency>
+        </Dependencies>
         <Repository><![CDATA[https://github.com/sergiarjogo-prog/CustomMenuBackgroundImages]]></Repository>
         <Issues><![CDATA[https://github.com/sergiarjogo-prog/CustomMenuBackgroundImages/issues]]></Issues>
         <Tags>
@@ -14132,6 +14134,27 @@ Enjoy!</Description>
         </Tags>
         <Authors>
             <Author>JamesStar</Author>
+        </Authors>
+    </Manifest>
+        <Manifest>
+        <Name>QuirrelBoss</Name>
+        <Description>Adds a dream boss fight against Quirrel, accessible from the Blue Lake, the Hall of Gods and the Pantheon of Hallownest.</Description>
+        <Version>1.6.1.0</Version>
+        <Link SHA256="bb6550915753de5c4e88dcd05f5f1d778ea015d9d9643ccb1eb637b4e82b62f7">
+            <![CDATA[https://github.com/gao94612/QuirrelBoss/releases/download/v1.6.1/QuirrelBoss.zip]]>
+        </Link>
+        <Dependencies>
+            <Dependency>More Godhome Space</Dependency>
+        </Dependencies>
+        <Repository>
+            <![CDATA[https://github.com/gao94612/QuirrelBoss]]>
+        </Repository>
+        <Tags>
+            <Tag>Boss</Tag>
+            <Tag>LLM-Assisted</Tag>
+        </Tags>
+        <Authors>
+            <Author>gao94612</Author>
         </Authors>
     </Manifest>
 </ModLinks>
