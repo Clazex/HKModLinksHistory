@@ -50,3 +50,14 @@ HKMP.Rounds
 VolleyballTamer
 HallownestPlus
 HpSync
+CorpseDreamRando
+CustomSpores
+GeoRando
+HKMP.List
+HKMP.Spectator
+ItemReveal
+LegacyRando
+LoadNormalizer
+MoreStags
+TheRealTransitionRando
+YetAnotherRandoConnection

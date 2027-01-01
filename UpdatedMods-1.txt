@@ -1,0 +1,10 @@
+CorpseDreamRando
+GeoRando
+HKMP.List
+HKMP.Spectator
+ItemReveal
+LegacyRando
+LoadNormalizer
+MoreStags
+TheRealTransitionRando
+YetAnotherRandoConnection

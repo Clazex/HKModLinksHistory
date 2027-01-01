@@ -20,3 +20,4 @@ HallownestPlus
 Mythical Infinity Boss
 VolleyballTamer
 HpSync
+CustomSpores

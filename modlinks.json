@@ -2277,11 +2277,11 @@
   },
   "CorpseDreamRando": {
     "description": "A Randomizer connection that adds dream nail dialogue for background corpses",
-    "version": "1.0.3.0",
+    "version": "1.0.4.0",
     "links": {
       "type": "universal",
-      "sha256": "F62624AD25377BA2829B2E986A2CE596F19A144B6C80241D8DDF7AEE74D4AF74",
-      "url": "https://github.com/TheMathGeek314/CorpseDreamRando/releases/download/v1.0.3.0/CorpseDreamRando.zip"
+      "sha256": "2164859B235B15F676E43E502B30849802DD9DC82631CEE88D4093E2AED752F8",
+      "url": "https://github.com/TheMathGeek314/CorpseDreamRando/releases/download/v1.0.4.0/CorpseDreamRando.zip"
     },
     "dependencies": [
       "ItemChanger",
@@ -2786,6 +2786,22 @@
     ],
     "authors": [
       "SFGrenade"
+    ]
+  },
+  "CustomSpores": {
+    "description": "Change the color of your sporeshroom particles",
+    "version": "1.0.0.0",
+    "links": {
+      "type": "universal",
+      "sha256": "90FBD8BF785CAC7BA73E5B61D6D8F529ED49B5353CA9871FDACE069DDA1FA502",
+      "url": "https://github.com/TheMathGeek314/CustomSpores/releases/download/v1.0.0.0/CustomSpores.zip"
+    },
+    "dependencies": [
+      "Satchel"
+    ],
+    "repository": "https://github.com/TheMathGeek314/CustomSpores/",
+    "authors": [
+      "TheMathGeek_314"
     ]
   },
   "CustomizableAbilities": {
@@ -3738,22 +3754,6 @@
     ],
     "authors": [
       "DanielStegink"
-    ]
-  },
-  "EndlessIBaldur": {
-    "description": "A mod for practicing itemless baldur",
-    "version": "1.0.0.0",
-    "links": {
-      "type": "universal",
-      "sha256": "CDE8623212B7EFBF686A0D5A62E3F2803D43CEAA1020649243EE739232F5E3F7",
-      "url": "https://github.com/TheMathGeek314/EndlessIBaldur/releases/download/v1.0.0.0/EndlessIBaldur.zip"
-    },
-    "dependencies": [
-      "Satchel"
-    ],
-    "repository": "https://github.com/TheMathGeek314/EndlessIBaldur/",
-    "authors": [
-      "TheMathGeek_314"
     ]
   },
   "EnemiesFightingEachOther": {
@@ -4850,11 +4850,11 @@
   },
   "GeoRando": {
     "description": "A Randomizer connection for every individual piece of geo",
-    "version": "1.0.3.1",
+    "version": "1.0.4.0",
     "links": {
       "type": "universal",
-      "sha256": "320C1BEDBF6D75983A90A30229A457BBD73D97F85DF25EE5BDDA5F795FE54360",
-      "url": "https://github.com/TheMathGeek314/GeoRando/releases/download/v1.0.3.1/GeoRando.zip"
+      "sha256": "1F7445F76C9051A99CA7E4B1750661C6BB462290A891B8C2EB1A441AF92EDCDF",
+      "url": "https://github.com/TheMathGeek314/GeoRando/releases/download/v1.0.4.0/GeoRando.zip"
     },
     "dependencies": [
       "ItemChanger",
@@ -5661,19 +5661,19 @@
   },
   "HKMP.List": {
     "description": "An HKMP addon for displaying the player list and managing host settings.",
-    "version": "1.1.0.0",
+    "version": "2.0.0.0",
     "links": {
       "type": "universal",
-      "sha256": "7EBC40F079B4784E91B6CA88A5635232397389C3928D78EFC60A456EE6FDB2EF",
-      "url": "https://github.com/aristocrat27/HKMP.List/releases/download/1.1.0.0/HKMP.List.zip"
+      "sha256": "14C05E17196053234F610B8A0C9E6773E9A03F1E8AE8DE36EFDF8D5FB4A547C4",
+      "url": "https://github.com/aristocrat27/HKMP.List/releases/download/2.0.0.0/HKMP.List.zip"
     },
     "dependencies": [
-      "HKMP"
+      "HKMP",
+      "Invincibility Monitor"
     ],
     "repository": "https://github.com/aristocrat27/HKMP.List",
     "integrations": [
-      "HKMP.MoreTeams",
-      "HKMP.Rounds"
+      "HKMP.MoreTeams"
     ],
     "tags": [
       "Accessibility",
@@ -5771,14 +5771,17 @@
   },
   "HKMP.Spectator": {
     "description": "An HKMP addon that adds a spectator mode, free-cam, player tracking, and integration with HKMP.Rounds.",
-    "version": "1.0.0.0",
+    "version": "2.0.0.0",
     "links": {
       "type": "universal",
-      "sha256": "F599994CA2FA5E7C814815B277C722546596DA8978701508FD3B7F1A48D65B47",
-      "url": "https://github.com/aristocrat27/HKMP.Spectator/releases/download/Release/HKMP.Spectator.zip"
+      "sha256": "32A2F0EBB2AFF7B718948482AD147334E51C76F99705CB930580E47397BEBCB7",
+      "url": "https://github.com/aristocrat27/HKMP.Spectator/releases/download/2.0.0.0/HKMP.Spectator.zip"
     },
     "dependencies": [
-      "HKMP"
+      "HKMP",
+      "MagicUI",
+      "MapChanger",
+      "Satchel"
     ],
     "repository": "https://github.com/aristocrat27/HKMP.Spectator",
     "integrations": [
@@ -6955,11 +6958,11 @@
   },
   "ItemReveal": {
     "description": "A Hollow Knight mod that allows you to reveal the location of specific items on the map at the start of a randomizer 4 save.",
-    "version": "0.1.0.0",
+    "version": "0.1.1.0",
     "links": {
       "type": "universal",
-      "sha256": "8B2AED1C694FD14CCE7C1737AD30C97F8003751DB9E788DB7714CB1C78AC4B2B",
-      "url": "https://github.com/jwwood3/ItemReveal/releases/download/v0.1.0.0/ItemReveal.zip"
+      "sha256": "E1F37CFB8A77CF36F4895AB863C218388E6B6562E698DC0366319B76EFE307B8",
+      "url": "https://github.com/jwwood3/ItemReveal/releases/download/v0.1.1.0/ItemReveal.zip"
     },
     "dependencies": [
       "ItemChanger",
@@ -7262,11 +7265,11 @@
   },
   "LegacyRando": {
     "description": "A Randomizer connection for old removed objects",
-    "version": "1.0.1.0",
+    "version": "1.0.2.0",
     "links": {
       "type": "universal",
-      "sha256": "8A59265DDA829021F25931B1A586042DE376FB8F13E4DBAA73B4A6187B27FDB8",
-      "url": "https://github.com/TheMathGeek314/LegacyRando/releases/download/v1.0.1.0/LegacyRando.zip"
+      "sha256": "62A3AA5F35C90408C9CFF5A3B9BEC09B8DA96CB7285480DFE28AA40081E1B281",
+      "url": "https://github.com/TheMathGeek314/LegacyRando/releases/download/v1.0.2.0/LegacyRando.zip"
     },
     "dependencies": [
       "ItemChanger",
@@ -7450,11 +7453,11 @@
   },
   "LoadNormalizer": {
     "description": "Mod which extends loads to a user-defined cap, to synchronize loading for races.",
-    "version": "2.1.0.0",
+    "version": "2.2.0.0",
     "links": {
       "type": "universal",
-      "sha256": "125DFDACDA85550ED73F7A4A625182D219A4097E007F93503F3F7139B4FE6B67",
-      "url": "https://github.com/homothetyhk/HollowKnight.LoadNormalizer/releases/download/v2.1/LoadNormalizer.zip"
+      "sha256": "29B90A547F8B72B7AA599FE1958B28C2BAB40864FE086C3767765C26A0ED18DC",
+      "url": "https://github.com/homothetyhk/HollowKnight.LoadNormalizer/releases/download/v2.2.0/LoadNormalizer.zip"
     },
     "dependencies": [],
     "repository": "https://github.com/homothetyhk/HollowKnight.LoadNormalizer/"
@@ -8411,11 +8414,11 @@
   },
   "MoreStags": {
     "description": "A Randomizer connection which adds new stag stations",
-    "version": "1.1.2.10",
+    "version": "1.1.3.0",
     "links": {
       "type": "universal",
-      "sha256": "A64704EB6966E4AFBB348B56D26C9F8AE150D6AB2C0058BCEAD8032CFFEDE779",
-      "url": "https://github.com/TheMathGeek314/MoreStags/releases/download/v1.1.2.10/MoreStags.zip"
+      "sha256": "3F9A11DE0F6D1CD89A36C1E4D1CA9F53EE9D53B6466E9A6048BF5C42BF110828",
+      "url": "https://github.com/TheMathGeek314/MoreStags/releases/download/v1.1.3.0/MoreStags.zip"
     },
     "dependencies": [
       "AlreadyEnoughPlayMaker",
@@ -12524,11 +12527,11 @@
   },
   "TheRealTransitionRando": {
     "description": "A Randomizer connection that puts transitions into the same pool as the other items",
-    "version": "1.1.2.0",
+    "version": "1.1.3.0",
     "links": {
       "type": "universal",
-      "sha256": "CEC45DABFB1D24F0C9291EDEDEAA18284CDE307F8CA41D3D98BE431563943C34",
-      "url": "https://github.com/TheMathGeek314/TheRealTransitionRando/releases/download/v1.1.2.0/TheRealTransitionRando.zip"
+      "sha256": "65AC9F7D0BFEAACDC7D484B8BE833EB5BF15CC34A0925D4E1D4E76AF07D0ED2F",
+      "url": "https://github.com/TheMathGeek314/TheRealTransitionRando/releases/download/v1.1.3.0/TheRealTransitionRando.zip"
     },
     "dependencies": [
       "ItemChanger",
@@ -13443,11 +13446,11 @@
   },
   "YetAnotherRandoConnection": {
     "description": "A Randomizer add-on with an assortment of additions",
-    "version": "1.3.1.0",
+    "version": "1.3.2.0",
     "links": {
       "type": "universal",
-      "sha256": "1E2B53F3C006B8D2FBE48FC4D971AB6AF94829120C53EFD9DB8255227E51E3C4",
-      "url": "https://github.com/TheMathGeek314/YetAnotherRandoConnection/releases/download/v1.3.1.0/YetAnotherRandoConnection.zip"
+      "sha256": "013D3BE4876D86E4486833E9D640871D2CCC2E2C57B52C32B08CC9D0104F43DC",
+      "url": "https://github.com/TheMathGeek314/YetAnotherRandoConnection/releases/download/v1.3.2.0/YetAnotherRandoConnection.zip"
     },
     "dependencies": [
       "ItemChanger",

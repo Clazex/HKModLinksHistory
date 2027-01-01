@@ -82,6 +82,12 @@
   + Cosmetic
   + LLM-Assisted
 
+### CustomSpores
+
+- Description: Change the color of your sporeshroom particles
+- Dependencies
+  + Satchel
+
 ### HKMP.ItemSync
 
 - Description: An HKMP addon that syncs items and world progress across a room or within each team, with optional shared saves.
@@ -194,6 +200,7 @@
 
 ## Removed mods
 
+- EndlessIBaldur
 - U-tils
 
 
@@ -215,6 +222,10 @@
 
 - Version: 3.0.7.0 -> 3.0.9.0
 
+### CorpseDreamRando
+
+- Version: 1.0.3.0 -> 1.0.4.0
+
 ### EnchantedMask
 
 - Version: 1.5.1.0 -> 1.5.2.0
@@ -223,9 +234,26 @@
 
 - Version: 1.2.0.1 -> 1.2.0.2
 
+### GeoRando
+
+- Version: 1.0.3.1 -> 1.0.4.0
+
 ### GodSeekerPlus
 
 - Version: 0.25.0.0 -> 0.26.0.0
+
+### HKMP.List
+
+- Version: 1.1.0.0 -> 2.0.0.0
+- Dependencies
+  + Added
+    - Invincibility Monitor
+- Integrations
+  + Removed
+    - HKMP.Rounds
+- Tags
+  + Removed
+    - LLM-Assisted
 
 ### HKMP.MoreTeams
 
@@ -237,6 +265,18 @@
 ### HKMP.Rounds
 
 - Version: 2.0.0.0 -> 2.1.1.2
+- Tags
+  + Removed
+    - LLM-Assisted
+
+### HKMP.Spectator
+
+- Version: 1.0.0.0 -> 2.0.0.0
+- Dependencies
+  + Added
+    - MagicUI
+    - MapChanger
+    - Satchel
 - Tags
   + Removed
     - LLM-Assisted
@@ -256,9 +296,21 @@
 
 - Version: 0.1.7.0 -> 1.2.5.0
 
+### ItemReveal
+
+- Version: 0.1.0.0 -> 0.1.1.0
+
+### LegacyRando
+
+- Version: 1.0.1.0 -> 1.0.2.0
+
+### LoadNormalizer
+
+- Version: 2.1.0.0 -> 2.2.0.0
+
 ### MoreStags
 
-- Version: 1.1.2.9 -> 1.1.2.10
+- Version: 1.1.2.9 -> 1.1.3.0
 
 ### ParryMod
 
@@ -274,7 +326,15 @@
   + Added
     - HKMP
 
+### TheRealTransitionRando
+
+- Version: 1.1.2.0 -> 1.1.3.0
+
 ### UltimateChickenKnight
 
 - Version: 2.0.1.0 -> 2.0.2.0
+
+### YetAnotherRandoConnection
+
+- Version: 1.3.1.0 -> 1.3.2.0
 

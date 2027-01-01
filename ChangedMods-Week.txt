@@ -1,15 +1,17 @@
-Architect
-BenchwarpInAtlas
-CloseInventoryFix
-CompanionMod
-CursorInInventory
-HKMP.ItemSync
-HKMP.Rounds
-HallownestPlus
-Mythical Infinity Boss
 HKMP.ItemSync
 HKMP.MoreTeams
 HKMP.Rounds
 VolleyballTamer
 HallownestPlus
 HpSync
+CorpseDreamRando
+CustomSpores
+GeoRando
+HKMP.List
+HKMP.Spectator
+ItemReveal
+LegacyRando
+LoadNormalizer
+MoreStags
+TheRealTransitionRando
+YetAnotherRandoConnection

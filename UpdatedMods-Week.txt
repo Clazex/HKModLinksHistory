@@ -1,7 +1,14 @@
-Architect
-CompanionMod
-HKMP.Rounds
 HKMP.ItemSync
 HKMP.MoreTeams
 HKMP.Rounds
 HallownestPlus
+CorpseDreamRando
+GeoRando
+HKMP.List
+HKMP.Spectator
+ItemReveal
+LegacyRando
+LoadNormalizer
+MoreStags
+TheRealTransitionRando
+YetAnotherRandoConnection

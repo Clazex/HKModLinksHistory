@@ -3,54 +3,11 @@
 
 ## New mods
 
-### BenchwarpInAtlas
+### CustomSpores
 
-- Description: Travel to previously used benches from the world map with the mouse or controller. Optionally uses MapChanger icons.
+- Description: Change the color of your sporeshroom particles
 - Dependencies
-  + CursorInInventory
-- Integrations
-  + MapChanger
-- Tags
-  + Gameplay
-  + LLM-Assisted
-
-### CloseInventoryFix
-
-- Description: Hold B or F9 for 1.2 seconds to request a normal close when the inventory is stuck open.
-- Tags
-  + LLM-Assisted
-  + Utility
-
-### CursorInInventory
-
-- Description: Adds mouse navigation, charm selection, journal scrolling and map dragging to the inventory.
-- Tags
-  + Accessibility
-  + LLM-Assisted
-
-### HKMP.ItemSync
-
-- Description: An HKMP addon that syncs items and world progress across a room or within each team, with optional shared saves.
-- Dependencies
-  + HKMP
-  + ItemChanger
-- Integrations
-  + HKMP.MoreTeams
-- Tags
-  + LLM-Assisted
-  + Utility
-
-### HallownestPlus
-
-- Description: Adds four new charms, two new abilities and charm combos to find in Hallownest. Can be used with the randomizer.
-- Dependencies
-  + SFCore
-- Integrations
-  + Randomizer 4
-- Tags
-  + Charm
-  + Gameplay
-  + LLM-Assisted
+  + Satchel
 
 ### HpSync
 
@@ -59,14 +16,6 @@
   + HKMP
 - Tags
   + Gameplay
-
-### Mythical Infinity Boss
-
-- Description: A harder new version of Infinity.
-- Dependencies
-  + Vasi
-- Tags
-  + Boss
 
 ### VolleyballTamer
 
@@ -77,30 +26,80 @@
   + LLM-Assisted
 
 
+## Removed mods
+
+- EndlessIBaldur
+
+
 ## Updated mods
 
-### Architect
+### CorpseDreamRando
 
-- Version: 3.42.0.1 -> 3.42.1.0
+- Version: 1.0.3.0 -> 1.0.4.0
 
-### CompanionMod
+### GeoRando
 
-- Version: 1.3.0.0 -> 1.4.0.0
+- Version: 1.0.3.1 -> 1.0.4.0
+
+### HKMP.ItemSync
+
+- Version: 1.0.0.0 -> 1.0.1.1
+
+### HKMP.List
+
+- Version: 1.1.0.0 -> 2.0.0.0
 - Dependencies
   + Added
-    - Satchel
+    - Invincibility Monitor
+- Integrations
+  + Removed
+    - HKMP.Rounds
 
 ### HKMP.MoreTeams
 
 - Version: 1.0.1.1 -> 1.0.1.2
-- Tags
-  + Removed
-    - LLM-Assisted
 
 ### HKMP.Rounds
 
-- Version: 2.0.1.1 -> 2.1.1.2
-- Tags
-  + Removed
-    - LLM-Assisted
+- Version: 2.1.1.1 -> 2.1.1.2
+
+### HKMP.Spectator
+
+- Version: 1.0.0.0 -> 2.0.0.0
+- Dependencies
+  + Added
+    - MagicUI
+    - MapChanger
+    - Satchel
+
+### HallownestPlus
+
+- Version: 1.11.0.0 -> 1.12.0.0
+- Description
+  + Old: Adds three new charms, two new abilities and charm combos to find in Hallownest. Can be used with the randomizer.
+  + New: Adds four new charms, two new abilities and charm combos to find in Hallownest. Can be used with the randomizer.
+
+### ItemReveal
+
+- Version: 0.1.0.0 -> 0.1.1.0
+
+### LegacyRando
+
+- Version: 1.0.1.0 -> 1.0.2.0
+
+### LoadNormalizer
+
+- Version: 2.1.0.0 -> 2.2.0.0
+
+### MoreStags
+
+- Version: 1.1.2.10 -> 1.1.3.0
+
+### TheRealTransitionRando
+
+- Version: 1.1.2.0 -> 1.1.3.0
+
+### YetAnotherRandoConnection
+
+- Version: 1.3.1.0 -> 1.3.2.0
 
