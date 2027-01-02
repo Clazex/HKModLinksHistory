@@ -14232,10 +14232,10 @@ Enjoy!</Description>
     <Manifest>
         <Name>HallownestPlus</Name>
         <DisplayName>Hallownest+</DisplayName>
-        <Description>Adds three new charms, two new abilities and charm combos to find in Hallownest. Can be used with the randomizer.</Description>
-        <Version>1.11.0.0</Version>
-        <Link SHA256="119ed3f96d4f5fb4fd3f4ce8b06aafc4e06a225fb0bbf5b14344ca10760172e1">
-            <![CDATA[https://github.com/Dexter2Kylo/HallownestPlus/releases/download/v1.11.0/HallownestPlus.zip]]>
+        <Description>Adds four new charms, two new abilities and charm combos to find in Hallownest. Can be used with the randomizer.</Description>
+        <Version>1.12.0.0</Version>
+        <Link SHA256="85e5203d520376218a30cdc2316b7de975079d8fb23b7a60bae18132ce384247">
+            <![CDATA[https://github.com/Dexter2Kylo/HallownestPlus/releases/download/v1.12.0/HallownestPlus.zip]]>
         </Link>
         <Dependencies>
             <Dependency>SFCore</Dependency>
@@ -14344,5 +14344,30 @@ Enjoy!</Description>
             <Author>Windflower</Author>
         </Authors>
     </Manifest>
+    <Manifest>
+        <Name>HpSync</Name>
+        <Description>Co-op synchronization addon for HKMP: keeps enemy health, boss fights, lifts and several co-op mechanics in sync.</Description>
+        <Version>1.8.0.0</Version>
+        <Link SHA256="1F1A469BC9FD6603E69EE63C7DBBDB1628198FAD1CB023596176A6710688C16E">
+            <![CDATA[https://github.com/Airon332/HollowKnightHpSync/releases/download/v1.8.0/HpSync-1.8.0-lumafly.zip]]>
+        </Link>
+        <Dependencies>
+            <Dependency>HKMP</Dependency>
+        </Dependencies>
+        <Repository>
+            <![CDATA[https://github.com/Airon332/HollowKnightHpSync]]>
+        </Repository>
+        <ReadMe>
+            <![CDATA[https://raw.githubusercontent.com/Airon332/HollowKnightHpSync/main/README.md]]>
+        </ReadMe>
+        <Issues>
+            <![CDATA[https://github.com/Airon332/HollowKnightHpSync/issues]]>
+        </Issues>
+        <Tags>
+            <Tag>Gameplay</Tag>
+        </Tags>
+        <Authors>
+            <Author>Airon332</Author>
+        </Authors>
+    </Manifest>
 </ModLinks>
-

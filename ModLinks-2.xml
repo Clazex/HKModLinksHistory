@@ -144,8 +144,8 @@
         <Name>ItemReveal</Name>
         <DisplayName>ItemReveal</DisplayName>
         <Description>A Hollow Knight mod that allows you to reveal the location of specific items on the map at the start of a randomizer 4 save.</Description>
-        <Version>0.1.0.0</Version>
-        <Link SHA256="8b2aed1c694fd14cce7c1737ad30c97f8003751db9e788db7714cb1c78ac4b2b"><![CDATA[https://github.com/jwwood3/ItemReveal/releases/download/v0.1.0.0/ItemReveal.zip]]></Link>
+        <Version>0.1.1.0</Version>
+        <Link SHA256="e1f37cfb8a77cf36f4895ab863c218388e6b6562e698dc0366319b76efe307b8"><![CDATA[https://github.com/jwwood3/ItemReveal/releases/download/v0.1.1.0/ItemReveal.zip]]></Link>
         <Dependencies>
             <Dependency>Randomizer 4</Dependency>
             <Dependency>RandomizerCore</Dependency>
@@ -1640,6 +1640,21 @@ Not recommended for use in new mods.</Description>
         </Authors>
     </Manifest>
     <Manifest>
+        <Name>CustomSpores</Name>
+        <Description>Change the color of your sporeshroom particles</Description>
+        <Version>1.0.0.0</Version>
+        <Link SHA256="90FBD8BF785CAC7BA73E5B61D6D8F529ED49B5353CA9871FDACE069DDA1FA502"><![CDATA[https://github.com/TheMathGeek314/CustomSpores/releases/download/v1.0.0.0/CustomSpores.zip]]></Link>
+        <Dependencies>
+            <Dependency>Satchel</Dependency>
+        </Dependencies>
+        <Repository>
+            <![CDATA[https://github.com/TheMathGeek314/CustomSpores/]]>
+        </Repository>
+        <Authors>
+            <Author>TheMathGeek_314</Author>
+        </Authors>
+    </Manifest>
+    <Manifest>
         <Name>Isma's Embrace</Name>
         <Description>A Randomizer connection for swimming beneath the surface</Description>
         <Version>1.0.2.0</Version>
@@ -1709,8 +1724,8 @@ Not recommended for use in new mods.</Description>
     <Manifest>
         <Name>LegacyRando</Name>
         <Description>A Randomizer connection for old removed objects</Description>
-        <Version>1.0.1.0</Version>
-        <Link SHA256="8A59265DDA829021F25931B1A586042DE376FB8F13E4DBAA73B4A6187B27FDB8"><![CDATA[https://github.com/TheMathGeek314/LegacyRando/releases/download/v1.0.1.0/LegacyRando.zip]]></Link>
+        <Version>1.0.2.0</Version>
+        <Link SHA256="62A3AA5F35C90408C9CFF5A3B9BEC09B8DA96CB7285480DFE28AA40081E1B281"><![CDATA[https://github.com/TheMathGeek314/LegacyRando/releases/download/v1.0.2.0/LegacyRando.zip]]></Link>
         <Dependencies>
             <Dependency>ItemChanger</Dependency>
             <Dependency>MenuChanger</Dependency>
@@ -1848,8 +1863,8 @@ Not recommended for use in new mods.</Description>
     <Manifest>
         <Name>TheRealTransitionRando</Name>
         <Description>A Randomizer connection that puts transitions into the same pool as the other items</Description>
-        <Version>1.1.2.0</Version>
-        <Link SHA256="CEC45DABFB1D24F0C9291EDEDEAA18284CDE307F8CA41D3D98BE431563943C34"><![CDATA[https://github.com/TheMathGeek314/TheRealTransitionRando/releases/download/v1.1.2.0/TheRealTransitionRando.zip]]></Link>
+        <Version>1.1.3.0</Version>
+        <Link SHA256="65AC9F7D0BFEAACDC7D484B8BE833EB5BF15CC34A0925D4E1D4E76AF07D0ED2F"><![CDATA[https://github.com/TheMathGeek314/TheRealTransitionRando/releases/download/v1.1.3.0/TheRealTransitionRando.zip]]></Link>
         <Dependencies>
             <Dependency>ItemChanger</Dependency>
             <Dependency>MenuChanger</Dependency>
@@ -1876,8 +1891,8 @@ Not recommended for use in new mods.</Description>
     <Manifest>
         <Name>CorpseDreamRando</Name>
         <Description>A Randomizer connection that adds dream nail dialogue for background corpses</Description>
-        <Version>1.0.3.0</Version>
-        <Link SHA256="F62624AD25377BA2829B2E986A2CE596F19A144B6C80241D8DDF7AEE74D4AF74"><![CDATA[https://github.com/TheMathGeek314/CorpseDreamRando/releases/download/v1.0.3.0/CorpseDreamRando.zip]]></Link>
+        <Version>1.0.4.0</Version>
+        <Link SHA256="2164859B235B15F676E43E502B30849802DD9DC82631CEE88D4093E2AED752F8"><![CDATA[https://github.com/TheMathGeek314/CorpseDreamRando/releases/download/v1.0.4.0/CorpseDreamRando.zip]]></Link>
         <Dependencies>
             <Dependency>ItemChanger</Dependency>
             <Dependency>MenuChanger</Dependency>
@@ -1936,8 +1951,8 @@ Not recommended for use in new mods.</Description>
     <Manifest>
         <Name>MoreStags</Name>
         <Description>A Randomizer connection which adds new stag stations</Description>
-        <Version>1.1.2.10</Version>
-        <Link SHA256="A64704EB6966E4AFBB348B56D26C9F8AE150D6AB2C0058BCEAD8032CFFEDE779"><![CDATA[https://github.com/TheMathGeek314/MoreStags/releases/download/v1.1.2.10/MoreStags.zip]]></Link>
+        <Version>1.1.3.0</Version>
+        <Link SHA256="3F9A11DE0F6D1CD89A36C1E4D1CA9F53EE9D53B6466E9A6048BF5C42BF110828"><![CDATA[https://github.com/TheMathGeek314/MoreStags/releases/download/v1.1.3.0/MoreStags.zip]]></Link>
         <Dependencies>
             <Dependency>AlreadyEnoughPlayMaker</Dependency>
             <Dependency>ItemChanger</Dependency>
@@ -2019,8 +2034,8 @@ Not recommended for use in new mods.</Description>
     <Manifest>
         <Name>GeoRando</Name>
         <Description>A Randomizer connection for every individual piece of geo</Description>
-        <Version>1.0.3.1</Version>
-        <Link SHA256="320C1BEDBF6D75983A90A30229A457BBD73D97F85DF25EE5BDDA5F795FE54360"><![CDATA[https://github.com/TheMathGeek314/GeoRando/releases/download/v1.0.3.1/GeoRando.zip]]></Link>
+        <Version>1.0.4.0</Version>
+        <Link SHA256="1F7445F76C9051A99CA7E4B1750661C6BB462290A891B8C2EB1A441AF92EDCDF"><![CDATA[https://github.com/TheMathGeek314/GeoRando/releases/download/v1.0.4.0/GeoRando.zip]]></Link>
         <Dependencies>
             <Dependency>ItemChanger</Dependency>
             <Dependency>MenuChanger</Dependency>
@@ -2057,8 +2072,8 @@ Not recommended for use in new mods.</Description>
     <Manifest>
         <Name>YetAnotherRandoConnection</Name>
         <Description>A Randomizer add-on with an assortment of additions</Description>
-        <Version>1.3.1.0</Version>
-        <Link SHA256="1E2B53F3C006B8D2FBE48FC4D971AB6AF94829120C53EFD9DB8255227E51E3C4"><![CDATA[https://github.com/TheMathGeek314/YetAnotherRandoConnection/releases/download/v1.3.1.0/YetAnotherRandoConnection.zip]]></Link>
+        <Version>1.3.2.0</Version>
+        <Link SHA256="013D3BE4876D86E4486833E9D640871D2CCC2E2C57B52C32B08CC9D0104F43DC"><![CDATA[https://github.com/TheMathGeek314/YetAnotherRandoConnection/releases/download/v1.3.2.0/YetAnotherRandoConnection.zip]]></Link>
         <Dependencies>
             <Dependency>ItemChanger</Dependency>
             <Dependency>MenuChanger</Dependency>
@@ -2256,21 +2271,6 @@ Not recommended for use in new mods.</Description>
         </Dependencies>
         <Repository>
             <![CDATA[https://github.com/TheMathGeek314/Flukemaster/]]>
-        </Repository>
-        <Authors>
-            <Author>TheMathGeek_314</Author>
-        </Authors>
-    </Manifest>
-    <Manifest>
-        <Name>EndlessIBaldur</Name>
-        <Description>A mod for practicing itemless baldur</Description>
-        <Version>1.0.0.0</Version>
-        <Link SHA256="CDE8623212B7EFBF686A0D5A62E3F2803D43CEAA1020649243EE739232F5E3F7"><![CDATA[https://github.com/TheMathGeek314/EndlessIBaldur/releases/download/v1.0.0.0/EndlessIBaldur.zip]]></Link>
-        <Dependencies>
-            <Dependency>Satchel</Dependency>
-        </Dependencies>
-        <Repository>
-            <![CDATA[https://github.com/TheMathGeek314/EndlessIBaldur/]]>
         </Repository>
         <Authors>
             <Author>TheMathGeek_314</Author>
@@ -4615,9 +4615,9 @@ All with an incredible new soundtrack!</Description>
     <Manifest>
         <Name>LoadNormalizer</Name>
         <Description>Mod which extends loads to a user-defined cap, to synchronize loading for races.</Description>
-        <Version>2.1.0.0</Version>
-        <Link SHA256="125DFDACDA85550ED73F7A4A625182D219A4097E007F93503F3F7139B4FE6B67">
-            <![CDATA[https://github.com/homothetyhk/HollowKnight.LoadNormalizer/releases/download/v2.1/LoadNormalizer.zip]]>
+        <Version>2.2.0.0</Version>
+        <Link SHA256="29b90a547f8b72b7aa599fe1958b28c2bab40864fe086c3767765c26a0ed18dc">
+            <![CDATA[https://github.com/homothetyhk/HollowKnight.LoadNormalizer/releases/download/v2.2.0/LoadNormalizer.zip]]>
         </Link>
         <Dependencies />
         <Repository>
@@ -13733,20 +13733,20 @@ Enjoy!</Description>
     <Manifest>
         <Name>HKMP.List</Name>
         <Description>An HKMP addon for displaying the player list and managing host settings.</Description>
-        <Version>1.1.0.0</Version>
-        <Link SHA256="7ebc40f079b4784e91b6ca88a5635232397389c3928d78efc60a456ee6fdb2ef">
-            <![CDATA[https://github.com/aristocrat27/HKMP.List/releases/download/1.1.0.0/HKMP.List.zip]]>
+        <Version>2.0.0.0</Version>
+        <Link SHA256="14c05e17196053234f610b8a0c9e6773e9a03f1e8ae8de36efdf8d5fb4a547c4">
+            <![CDATA[https://github.com/aristocrat27/HKMP.List/releases/download/2.0.0.0/HKMP.List.zip]]>
         </Link>
         <Dependencies>
             <Dependency>HKMP</Dependency>
+            <Dependency>Invincibility Monitor</Dependency>
         </Dependencies>
         <Repository>
             <![CDATA[https://github.com/aristocrat27/HKMP.List]]>
         </Repository>
-<Integrations>
-        <Integration>HKMP.Rounds</Integration>
-        <Integration>HKMP.MoreTeams</Integration>
-    </Integrations>
+        <Integrations>
+            <Integration>HKMP.MoreTeams</Integration>
+        </Integrations>
         <Tags>
             <Tag>Accessibility</Tag>
             <Tag>Utility</Tag>
@@ -13780,19 +13780,22 @@ Enjoy!</Description>
     <Manifest>
         <Name>HKMP.Spectator</Name>
         <Description>An HKMP addon that adds a spectator mode, free-cam, player tracking, and integration with HKMP.Rounds.</Description>
-        <Version>1.0.0.0</Version>
-        <Link SHA256="f599994ca2fa5e7c814815b277c722546596da8978701508fd3b7f1a48d65b47">
-            <![CDATA[https://github.com/aristocrat27/HKMP.Spectator/releases/download/Release/HKMP.Spectator.zip]]>
+        <Version>2.0.0.0</Version>
+        <Link SHA256="32a2f0ebb2aff7b718948482ad147334e51c76f99705cb930580e47397bebcb7">
+            <![CDATA[https://github.com/aristocrat27/HKMP.Spectator/releases/download/2.0.0.0/HKMP.Spectator.zip]]>
         </Link>
         <Dependencies>
             <Dependency>HKMP</Dependency>
+            <Dependency>MagicUI</Dependency>
+            <Dependency>MapChanger</Dependency>
+            <Dependency>Satchel</Dependency>
         </Dependencies>
         <Repository>
             <![CDATA[https://github.com/aristocrat27/HKMP.Spectator]]>
         </Repository>
-<Integrations>
-        <Integration>HKMP.Rounds</Integration>
-    </Integrations>
+        <Integrations>
+            <Integration>HKMP.Rounds</Integration>
+        </Integrations>
         <Tags>
             <Tag>Accessibility</Tag>
             <Tag>Utility</Tag>

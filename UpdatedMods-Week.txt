@@ -1,6 +1,3 @@
-HKMP.ItemSync
-HKMP.MoreTeams
-HKMP.Rounds
 HallownestPlus
 CorpseDreamRando
 GeoRando

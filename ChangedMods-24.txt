@@ -1,4 +1,0 @@
-Architect
-CinematicAspect
-HKMP.Timer
-HollowKnightTAS
